@@ -35,6 +35,7 @@
   <details>
   <summary>Behind it</summary>
   <a href="#sources">How sure is this?</a>
+  <a href="#credits">Credits</a>
   </details>
   <details>
   <summary>Secrets</summary>
@@ -196,15 +197,25 @@
 <section class="page" id="floors">
 <h1>Floors and board sizes</h1>
 <p class="lead">The normal world has floors 1 to 4. After that you continue in endless mode, or go through the portal to the <a href="#alternate">alternate world</a>.</p>
-<h2>What alternate floors count as</h2>
-<div class="scroll"><table><thead><tr><th>Floor</th><th class="n">Counts as floor</th><th class="n">Difficulty and items of floor</th></tr></thead><tbody>
-<tr><td>A1</td><td class="n">5</td><td class="n">3</td></tr><tr><td>A2</td><td class="n">6</td><td class="n">4</td></tr><tr><td>A3</td><td class="n">7</td><td class="n">5</td></tr><tr><td>A4</td><td class="n">8</td><td class="n">6</td></tr><tr><td>A5</td><td class="n">9</td><td class="n">7</td></tr>
-</tbody></table></div>
 <h2>Board sizes</h2>
 <p>Each floor uses three sizes of board. Challenges, guardians and crypts always use the large one.</p>
 <div class="scroll"><table><thead><tr><th>Difficulty</th><th>Small</th><th>Medium</th><th>Large</th></tr></thead><tbody><tr><td>Floor 1</td><td>9 × 7, 4 mines</td><td>11 × 7, 8 mines</td><td>11 × 9, 14 mines</td></tr><tr><td>Floor 2</td><td>11 × 9, 14 mines</td><td>13 × 9, 19 mines</td><td>13 × 11, 24 mines</td></tr><tr><td>Floor 3 or A1</td><td>13 × 11, 24 mines</td><td>15 × 11, 30 mines</td><td>15 × 13, 37 mines</td></tr><tr><td>Floor 4 or A2</td><td>15 × 13, 37 mines</td><td>17 × 13, 44 mines</td><td>17 × 15, 54 mines</td></tr><tr><td>Floor 5 or A3</td><td>17 × 15, 54 mines</td><td>19 × 15, 63 mines</td><td>19 × 17, 71 mines</td></tr><tr><td>Floor 6 or A4</td><td>19 × 17, 71 mines</td><td>21 × 17, 82 mines</td><td>21 × 19, 92 mines</td></tr><tr><td>Floor 7 or A5</td><td>21 × 19, 92 mines</td><td>23 × 19, 105 mines</td><td>23 × 21, 116 mines</td></tr></tbody></table></div>
 <p>These are the starting values. Curses and items can change them.</p>
 <p class="sure">Calculated from the formula in the code, not measured in the game.</p>
+<h2>What alternate floors count as</h2>
+<p>The game gives each alternate floor two different numbers:</p>
+<ul>
+<li><b>Progress:</b> used for your floor record, score and achievements. It's 4 higher than the floor's name, so A1 counts as floor 5.</li>
+<li><b>Difficulty:</b> used for the board size, the number of mines and which items you're offered. It's only 2 higher, so A1 plays like floor 3.</li>
+</ul>
+<div class="scroll"><table><thead><tr><th>Floor</th><th>Counts as (progress)</th><th>Plays like (difficulty)</th></tr></thead><tbody>
+<tr><td>A1</td><td>Floor 5</td><td>Floor 3</td></tr>
+<tr><td>A2</td><td>Floor 6</td><td>Floor 4</td></tr>
+<tr><td>A3</td><td>Floor 7</td><td>Floor 5</td></tr>
+<tr><td>A4</td><td>Floor 8</td><td>Floor 6</td></tr>
+<tr><td>A5</td><td>Floor 9</td><td>Floor 7</td></tr>
+</tbody></table></div>
+<p>So reaching A1 gives you the same credit as reaching floor 5 in the normal world, but on boards two floors easier. That's why the <a href="#alternate">alternate world</a> is the easier way to a high score.</p>
 </section>
 
 <section class="page" id="rooms">
@@ -423,228 +434,228 @@
 
 <section class="page" id="items">
 <h1>Items</h1>
-<p>All 218 entries with the game's own descriptions. Prices, rarity and other stats aren't included. Lines marked "Note" are ours.</p>
+<p>All 218 entries with the game's own descriptions. Prices, rarity and other stats aren't included. Lines marked "Note" are ours. Some icons are white or missing because of their <a href="#credits">licences</a>.</p>
 <input id="iq" type="search" placeholder="Filter by name or effect" aria-label="Filter items" autocomplete="off">
 <div class="tools" id="types" role="group" aria-label="Item type"></div>
 <p id="count" role="status"></p>
-<table class="items"><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody id="rows"><tr><td>Abacus</td><td>Relic</td><td>The Efficiency bonus grants 3 more gold.</td></tr>
-<tr><td>Ancient sigil</td><td>Relic</td><td>Something awaits ahead.<span class="note">Note: Comes in 3 parts from crypts and opens the <a href="#alternate">alternate world</a>.</span></td></tr>
-<tr><td>Artifact voucher</td><td>Relic</td><td>Shops offer 1 artifact.</td></tr>
-<tr><td>Begging bowl</td><td>Relic</td><td>Every stage offers items. Stages no longer pay gold.</td></tr>
-<tr><td>Blast charm</td><td>Relic</td><td>When a mine explodes, safely reveals the cells around the blast.</td></tr>
-<tr><td>Blue key</td><td>Relic</td><td>Items in chests will always be rare or higher.</td></tr>
-<tr><td>Bottomless chest</td><td>Relic</td><td>Chests contain twice as many items.</td></tr>
-<tr><td>Cartographer&#x27;s pin</td><td>Relic</td><td>1 more stage on each floor offers items.</td></tr>
-<tr><td>Chain reaction</td><td>Relic</td><td>Chords spread to every number they reveal.</td></tr>
-<tr><td>Chord nullifier</td><td>Relic</td><td>Chords can be used without counting as a click.</td></tr>
-<tr><td>Counting lens</td><td>Relic</td><td>Displays the number of mines for each column and row.</td></tr>
-<tr><td>Crown of thorns</td><td>Relic</td><td>Cursed hearts never grant curses.</td></tr>
-<tr><td>Cursed idol</td><td>Relic</td><td>Cursed stages always offer items.</td></tr>
-<tr><td>Daredevil&#x27;s charm</td><td>Relic</td><td>The Clean flags bonus grants 3 more gold.</td></tr>
-<tr><td>Defender&#x27;s oath</td><td>Relic</td><td>Grants 1 shield for every 3 stage rewards skipped.</td></tr>
-<tr><td>Discount voucher</td><td>Relic</td><td>Discounts shop items by 10%.</td></tr>
-<tr><td>Divine blessing</td><td>Relic</td><td>Guardian stages have 1 less curse. (can&#x27;t go below 1)</td></tr>
-<tr><td>Double tap</td><td>Relic</td><td>Revealing a 2 doesn&#x27;t count as a click.</td></tr>
-<tr><td>Dragon&#x27;s hoard</td><td>Relic</td><td>Gold cells on cursed stages give 1 more gold.</td></tr>
-<tr><td>Extra coin</td><td>Relic</td><td>Adds 1 gold cell to every stage.</td></tr>
-<tr><td>Feather charm</td><td>Relic</td><td>Mines deal 1 less damage, down to a minimum of 1.</td></tr>
-<tr><td>Flag nullifier</td><td>Relic</td><td>Flags can be used without counting as a click.</td></tr>
-<tr><td>Fortune idol</td><td>Relic</td><td>Gold earned is doubled.</td></tr>
-<tr><td>Four-leaf clover</td><td>Relic</td><td>Increases the odds of finding higher-rarity items.<span class="note">Note: +10 Luck. <a href="#luck">Luck</a></span></td></tr>
-<tr><td>GGEZ</td><td>Relic</td><td>All stages have a difficulty of 1. You can&#x27;t get any hearts anymore.</td></tr>
-<tr><td>Gold tooth</td><td>Relic</td><td>Breaking a golden heart consumes 5 less gold.</td></tr>
-<tr><td>Grave goods</td><td>Relic</td><td>Crypt relics are always rare or higher.</td></tr>
-<tr><td>Grave pass</td><td>Relic</td><td>Crypts are free to enter.</td></tr>
-<tr><td>Grave robber&#x27;s sack</td><td>Relic</td><td>Crypt rewards offer 1 more relic, and you can pick 1 more.</td></tr>
-<tr><td>Green apple</td><td>Relic</td><td>Doubles the amount of red hearts gained.</td></tr>
-<tr><td>Green key</td><td>Relic</td><td>Items in chests will always be uncommon or higher.</td></tr>
-<tr><td>Grid extender</td><td>Relic</td><td>Stage boards have 2 more columns.</td></tr>
-<tr><td>Guardian&#x27;s beacon</td><td>Relic</td><td>The guardian stage is visible from the start of each floor.</td></tr>
-<tr><td>Guiding flames</td><td>Relic</td><td>You can pick 1 more item on stage rewards.</td></tr>
-<tr><td>Haste charm</td><td>Relic</td><td>Removes 10 seconds from the timer at the start of each stage.</td></tr>
-<tr><td>Hawk eye</td><td>Relic</td><td>The first click of every stage always lands on an open area.<span class="note">Note: <a href="#classes/oracle">Oracle</a>, <a href="#classes/gambler">Gambler</a>, <a href="#classes/sentinel">Sentinel</a> and <a href="#classes/reaper">Reaper</a> start with it.</span></td></tr>
-<tr><td>Hermit&#x27;s lantern</td><td>Relic</td><td>Skipping stage rewards restores all empty hearts.</td></tr>
-<tr><td>Holy incense</td><td>Relic</td><td>The first altar offering on each floor also removes 1 curse from every stage of that floor.</td></tr>
-<tr><td>Insight glasses</td><td>Relic</td><td>Reveals the curses of any stage.<span class="note">Note: <a href="#classes/oracle">Oracle</a> and <a href="#classes/gambler">Gambler</a> start with it.</span></td></tr>
-<tr><td>Key ring</td><td>Relic</td><td>Vaults open with a single skeleton key.</td></tr>
-<tr><td>Kindling</td><td>Relic</td><td>Bonfires are stronger.</td></tr>
-<tr><td>Lightning rod</td><td>Relic</td><td>Ordinary stages have 1 less curse. Guardian stages have 1 more curse.</td></tr>
-<tr><td>Loyalty card</td><td>Relic</td><td>Every 4th shop purchase costs 25% less.</td></tr>
-<tr><td>Lucky three</td><td>Relic</td><td>A gold cell on a 3 gives 3 more gold.</td></tr>
-<tr><td>Mana band</td><td>Relic</td><td>Charges your artifact by 1 at the start of each stage.</td></tr>
-<tr><td>Marking chalk</td><td>Relic</td><td>Flagging a number flags the hidden cells around it, if they can only be mines.</td></tr>
-<tr><td>Mine sweeper</td><td>Relic</td><td>Stages contain 1 less mine.</td></tr>
-<tr><td>Nomad&#x27;s pack</td><td>Relic</td><td>Floors have no blacksmith. Shop items cost 20% less.</td></tr>
-<tr><td>Pack mule</td><td>Relic</td><td>Every 4th stage cleared grants an Extra carrot.</td></tr>
-<tr><td>Parrying dagger</td><td>Relic</td><td>When a shield breaks, locks a random mine.</td></tr>
-<tr><td>Powder keg</td><td>Relic</td><td>Every 3rd mine that explodes locks a random mine.</td></tr>
-<tr><td>Prayer beads</td><td>Relic</td><td>Each altar offering charges your artifact by 1.</td></tr>
-<tr><td>Price tag</td><td>Relic</td><td>Shop rerolls always cost 15 gold.</td></tr>
-<tr><td>Prism heart</td><td>Relic</td><td>Doubles the blue hearts, golden hearts and cursed hearts gained.</td></tr>
-<tr><td>Pristine gem</td><td>Relic</td><td>The Perfect game bonus grants 3 more gold.</td></tr>
-<tr><td>Prospector&#x27;s pick</td><td>Relic</td><td>A gold cell opened with a chord gives 2 more gold.</td></tr>
-<tr><td>Pure blessing</td><td>Relic</td><td>Every stage has 1 fewer curse.</td></tr>
-<tr><td>Purple key</td><td>Relic</td><td>Items in chests will always be epic or higher.</td></tr>
-<tr><td>Rabbit&#x27;s foot</td><td>Relic</td><td>Every 3rd cursed heart breaks without granting a curse.</td></tr>
-<tr><td>Rare candy</td><td>Relic</td><td>Discover effects offer 1 more choice.</td></tr>
-<tr><td>Relic magnet</td><td>Relic</td><td>Chests always contain a relic.</td></tr>
-<tr><td>Relic voucher</td><td>Relic</td><td>Shops have 1 more relic.</td></tr>
-<tr><td>Reliquary</td><td>Relic</td><td>Vaults always contain only relics.</td></tr>
-<tr><td>Sacrificial blade</td><td>Relic</td><td>Each altar offering consumes only 1 heart.</td></tr>
-<tr><td>Safe start</td><td>Relic</td><td>Prevents all damage from the first 5 clicks in a stage.</td></tr>
-<tr><td>Scrap seller</td><td>Relic</td><td>Grants 5 gold when a mine explodes.</td></tr>
-<tr><td>Seeker&#x27;s compass</td><td>Relic</td><td>Adds 1 chest indicator to the map.</td></tr>
-<tr><td>Single tap</td><td>Relic</td><td>Revealing a 1 doesn&#x27;t count as a click.</td></tr>
-<tr><td>Skeleton key</td><td>Relic</td><td>Opens vaults.<span class="note">Note: A vault needs 2, or 1 with the Key ring.</span></td></tr>
-<tr><td>Spider&#x27;s web</td><td>Relic</td><td>Gaining a curse charges your artifact by 1.</td></tr>
-<tr><td>Stopwatch</td><td>Relic</td><td>The Fast sweep bonus grants 3 more gold.</td></tr>
-<tr><td>Storm cell</td><td>Relic</td><td>Charges your artifact by 1 upon taking damage.</td></tr>
-<tr><td>Supply voucher</td><td>Relic</td><td>Shops have 1 more consumable.</td></tr>
-<tr><td>Swift hands</td><td>Relic</td><td>Removes 5 clicks at the start of each stage.</td></tr>
-<tr><td>Temporal hourglass</td><td>Relic</td><td>Slows the timer by 10%.</td></tr>
-<tr><td>Tinker&#x27;s oil</td><td>Relic</td><td>Charges your artifact by 1 with each repair at the blacksmith.</td></tr>
-<tr><td>Triple tap</td><td>Relic</td><td>Revealing a 3 doesn&#x27;t count as a click.</td></tr>
-<tr><td>Valor token</td><td>Relic</td><td>Increases stages&#x27; difficulty by 1.</td></tr>
-<tr><td>Vault deed</td><td>Relic</td><td>Every floor has a vault.</td></tr>
-<tr><td>Whetstone</td><td>Relic</td><td>Blacksmith repairs cost 5 less gold.</td></tr>
-<tr><td>White flag</td><td>Relic</td><td>Decreases stages&#x27; difficulty by 1.</td></tr>
-<tr><td>Wrecker&#x27;s hammer</td><td>Relic</td><td>Breaking a relic charges your artifact by 2.<span class="note">Note: See <a href="#relics">breaking relics</a>.</span></td></tr>
-<tr><td>Absolution</td><td>Consumable</td><td>Removes 2 curses you hold of your choice.</td></tr>
-<tr><td>Alchemist&#x27;s case</td><td>Consumable</td><td>Discover a rare consumable.</td></tr>
-<tr><td>Antidote</td><td>Consumable</td><td>Removes 1 poison.</td></tr>
-<tr><td>Blood coins</td><td>Consumable</td><td>Deals 1 damage. Grants 15 gold.</td></tr>
-<tr><td>Coined heart</td><td>Consumable</td><td>Grants 1 golden heart.</td></tr>
-<tr><td>Echo egg</td><td>Consumable</td><td>Breaks a stackable relic of your choice. Grants an Egg that contains 2 copies of it.</td></tr>
-<tr><td>Echo orb</td><td>Consumable</td><td>Duplicates a stackable relic of your choice.</td></tr>
-<tr><td>Elixir</td><td>Consumable</td><td>Grants 1 empty heart.</td></tr>
-<tr><td>Enhanced elixir</td><td>Consumable</td><td>Grants 1 empty heart, then restores 1 empty heart.</td></tr>
-<tr><td>Enhanced potion</td><td>Consumable</td><td>Restores 2 empty hearts.</td></tr>
-<tr><td>Eternal relic</td><td>Consumable</td><td>Discover an uncommon relic.</td></tr>
-<tr><td>Exorcism</td><td>Consumable</td><td>Removes a curse you hold of your choice.</td></tr>
-<tr><td>Gambler&#x27;s oath</td><td>Consumable</td><td>Grants 2 golden hearts and 1 cursed heart.</td></tr>
-<tr><td>Garage sale</td><td>Consumable</td><td>Breaks a relic of your choice. Grants 20 gold.</td></tr>
-<tr><td>Gilding</td><td>Consumable</td><td>Consumes 2 golden hearts. Grants a Fortune idol.</td></tr>
-<tr><td>Gold pouch</td><td>Consumable</td><td>Grants 10 gold.</td></tr>
-<tr><td>Gold vein</td><td>Consumable</td><td>Grants 2 golden hearts.</td></tr>
-<tr><td>Golden hope</td><td>Consumable</td><td>Grants 3 gold for each empty heart.</td></tr>
-<tr><td>Herbalist&#x27;s satchel</td><td>Consumable</td><td>Discover an uncommon consumable.</td></tr>
-<tr><td>Identity theft</td><td>Consumable</td><td>Discover a new trait.</td></tr>
-<tr><td>Knight&#x27;s vow</td><td>Consumable</td><td>Consumes 2 blue hearts. Grants 1 shield.</td></tr>
-<tr><td>Leeches</td><td>Consumable</td><td>Deals 1 damage. Removes all poison.</td></tr>
-<tr><td>Loan</td><td>Consumable</td><td>Grants 50 gold and Debt.</td></tr>
-<tr><td>Magic elixir</td><td>Consumable</td><td>Grants 3 empty hearts, then restores all empty hearts.</td></tr>
-<tr><td>Magic potion</td><td>Consumable</td><td>Restores all empty hearts.</td></tr>
-<tr><td>Mana catalyst</td><td>Consumable</td><td>Adds 1 empty charge to your artifact.</td></tr>
-<tr><td>Mana elixir</td><td>Consumable</td><td>Charges your artifact by 3.</td></tr>
-<tr><td>Mana potion</td><td>Consumable</td><td>Charges your artifact by 2.</td></tr>
-<tr><td>Mana sacrifice</td><td>Consumable</td><td>Consumes all artifact charges. Grants 1 empty heart per lost charge.</td></tr>
-<tr><td>Mana source</td><td>Consumable</td><td>Fully charges your artifact.</td></tr>
-<tr><td>Mana vial</td><td>Consumable</td><td>Charges your artifact by 1.</td></tr>
-<tr><td>Needle</td><td>Consumable</td><td>Consumes 1 red heart. Grants 3 blue hearts.</td></tr>
-<tr><td>Old relic</td><td>Consumable</td><td>Discover a common relic.</td></tr>
-<tr><td>Panacea</td><td>Consumable</td><td>Removes all poison.</td></tr>
-<tr><td>Patched shield</td><td>Consumable</td><td>Grants 1 broken shield.</td></tr>
-<tr><td>Pieces o&#x27; Eight</td><td>Consumable</td><td>Grants 8 gold.</td></tr>
-<tr><td>Pill</td><td>Consumable</td><td>???<span class="note">Note: Randomly +1 or −1 Luck. <a href="#luck">Luck</a></span></td></tr>
-<tr><td>Player madness</td><td>Consumable</td><td>Removes all hearts but one. Removes all shields. Breaks all relics. Grants GGEZ.</td></tr>
-<tr><td>Potion</td><td>Consumable</td><td>Restores 1 empty heart.</td></tr>
-<tr><td>Purifying candle</td><td>Consumable</td><td>Removes 1 cursed heart.</td></tr>
-<tr><td>Purifying rite</td><td>Consumable</td><td>Removes all cursed hearts. Grants 1 empty heart for each one removed.</td></tr>
-<tr><td>Renewal orb</td><td>Consumable</td><td>Breaks a relic of your choice, then discover a new relic.</td></tr>
-<tr><td>Runed relic</td><td>Consumable</td><td>Discover an epic relic.</td></tr>
-<tr><td>Sacred relic</td><td>Consumable</td><td>Discover a rare relic.</td></tr>
-<tr><td>Shield</td><td>Consumable</td><td>Grants 1 shield.</td></tr>
-<tr><td>Shuffle orb</td><td>Consumable</td><td>Replaces each relic with a random relic of the same rarity.</td></tr>
-<tr><td>Shuffle stone</td><td>Consumable</td><td>Replaces a random relic with a random relic of the same rarity.</td></tr>
-<tr><td>Soul</td><td>Consumable</td><td>Grants 1 blue heart.</td></tr>
-<tr><td>Soul bloom</td><td>Consumable</td><td>Destroys all empty hearts. Grants 2 blue hearts for each lost heart.</td></tr>
-<tr><td>Soul cluster</td><td>Consumable</td><td>Grants 3 blue hearts.</td></tr>
-<tr><td>Soul coins</td><td>Consumable</td><td>Consumes all gold. Grants 1 blue heart for every 10 gold lost.</td></tr>
-<tr><td>Tainted coin</td><td>Consumable</td><td>Grants 5 gold and 1 cursed heart.</td></tr>
-<tr><td>Will-o&#x27;-wisp</td><td>Consumable</td><td>Restores empty hearts, consuming 1 blue heart for each one restored.</td></tr>
-<tr><td>Amphora of time</td><td>Blessing</td><td>The timer runs 5 times slower on the next stage.</td></tr>
-<tr><td>Apprentice&#x27;s scroll</td><td>Blessing</td><td>The next stage rewards are uncommon or higher.</td></tr>
-<tr><td>Backorder</td><td>Blessing</td><td>The next shop reroll also restocks bought slots.</td></tr>
-<tr><td>Bottled fairy</td><td>Blessing</td><td>Restores all empty hearts after the next guardian stage.</td></tr>
-<tr><td>Bronze card</td><td>Blessing</td><td>All purchases during the next shop visit cost 10% less.</td></tr>
-<tr><td>Bulwark charm</td><td>Blessing</td><td>Blocks the next damage you take on a stage.</td></tr>
-<tr><td>Cottage</td><td>Blessing</td><td>The next 3 stages have 1 less difficulty.</td></tr>
-<tr><td>Debt</td><td>Blessing</td><td>No gold cells and no bonuses for the next 5 stages.<span class="note">Note: Also makes <a href="#challenges">challenges</a> pay nothing.</span></td></tr>
-<tr><td>Dice shard</td><td>Blessing</td><td>The next shop reroll costs nothing.</td></tr>
-<tr><td>Egg</td><td>Blessing</td><td>Contains 2 copies of a relic. Hatches after 3 stages.</td></tr>
-<tr><td>Extra carrot</td><td>Blessing</td><td>The next stage rewards show 1 more option.</td></tr>
-<tr><td>Extra flags</td><td>Blessing</td><td>Flags don&#x27;t count as clicks on the next stage.</td></tr>
-<tr><td>Ferryman&#x27;s coin</td><td>Blessing</td><td>Restores 1 empty heart upon death, then it breaks.</td></tr>
-<tr><td>Fortune&#x27;s bell</td><td>Blessing</td><td>The next guardian stage has 1 less curse.</td></tr>
-<tr><td>Golden ticket</td><td>Blessing</td><td>The next shop visit offers 1 artifact.</td></tr>
-<tr><td>Grave candle</td><td>Blessing</td><td>The next crypt is free to enter.</td></tr>
-<tr><td>Guiding light</td><td>Blessing</td><td>You can pick 1 more item from the next stage rewards.</td></tr>
-<tr><td>Healing salve</td><td>Blessing</td><td>Restores 1 empty heart at the start of each of the next 3 stages.</td></tr>
-<tr><td>Holy water</td><td>Blessing</td><td>The next stage has 1 less curse.</td></tr>
-<tr><td>Legendary scroll</td><td>Blessing</td><td>Stage rewards always contain legendary items. Breaks when you pick one of them.</td></tr>
-<tr><td>Mana well</td><td>Blessing</td><td>Charges your artifact by 1 at the start of each of the next 3 stages.</td></tr>
-<tr><td>Martyr&#x27;s token</td><td>Blessing</td><td>The next altar offering consumes no hearts.</td></tr>
-<tr><td>Master&#x27;s hammer</td><td>Blessing</td><td>The next shield repair at the blacksmith is free.</td></tr>
-<tr><td>Ocarina</td><td>Blessing</td><td>Chords don&#x27;t count as clicks on the next stage.</td></tr>
-<tr><td>Phoenix feather</td><td>Blessing</td><td>Restores all empty hearts upon death, then it breaks.</td></tr>
-<tr><td>Phoenix tear</td><td>Blessing</td><td>Restores 3 empty hearts upon death, then it breaks.</td></tr>
-<tr><td>Poison</td><td>Blessing</td><td>Deals 1 damage at the start of the next stage.</td></tr>
-<tr><td>Protective umbrella</td><td>Blessing</td><td>The first click of the next stage always lands on an open area.</td></tr>
-<tr><td>Purging stone</td><td>Blessing</td><td>Removes all curses from the next stage.</td></tr>
-<tr><td>Scholar&#x27;s scroll</td><td>Blessing</td><td>The next stage rewards are rare or higher.</td></tr>
-<tr><td>Secret passage</td><td>Blessing</td><td>Normal clicks don&#x27;t count on the next stage.</td></tr>
-<tr><td>Shovel</td><td>Blessing</td><td>The next stage has 2 more rows.</td></tr>
-<tr><td>Silver card</td><td>Blessing</td><td>All purchases during the next shop visit cost 50% less.</td></tr>
-<tr><td>Super star</td><td>Blessing</td><td>Prevents all damage on the next stage until the timer reaches 10 seconds.</td></tr>
-<tr><td>Surveyor&#x27;s map</td><td>Blessing</td><td>The next stage displays the number of mines for each column and row.</td></tr>
-<tr><td>Tent</td><td>Blessing</td><td>The next stage has 1 less difficulty.</td></tr>
-<tr><td>Tip jar</td><td>Blessing</td><td>Each bonus of the next stage grants 3 more gold.</td></tr>
-<tr><td>Tireless anvil</td><td>Blessing</td><td>The next repair at the blacksmith fixes all broken shields.</td></tr>
-<tr><td>Tools of the trade</td><td>Blessing</td><td>The next stage has 3 fewer mines.</td></tr>
-<tr><td>Aegis shard</td><td>Artifact</td><td>Repairs 1 shield.<span class="note">Note: The <a href="#classes/sentinel">Sentinel</a>'s starting artifact.</span></td></tr>
-<tr><td>Alchemy set</td><td>Artifact</td><td>Turns the current item choice into relics.</td></tr>
-<tr><td>Black grimoire</td><td>Artifact</td><td>Lifts the curses of the stage selected on the map.<span class="note">Note: The <a href="#classes/heretic">Heretic</a>'s starting artifact.</span></td></tr>
-<tr><td>Censer</td><td>Artifact</td><td>Consumes 1 blue heart. Clears the area within a radius of 1 around the selected cell.<span class="note">Note: The <a href="#classes/reaper">Reaper</a>'s starting artifact.</span></td></tr>
-<tr><td>Cleansing bell</td><td>Artifact</td><td>Removes a random curse you hold.</td></tr>
-<tr><td>Crystal ball</td><td>Artifact</td><td>Reveals 15 random cells.<span class="note">Note: The <a href="#classes/oracle">Oracle</a>'s starting artifact.</span></td></tr>
-<tr><td>Devil&#x27;s dice</td><td>Artifact</td><td>Throws a die onto a random cell on screen. Resolves an area around it based on the number rolled.<span class="note">Note: The <a href="#classes/gambler">Gambler</a>'s starting artifact.</span></td></tr>
-<tr><td>Drill</td><td>Artifact</td><td>Resolves 3 random columns.</td></tr>
-<tr><td>Echo stone</td><td>Artifact</td><td>Uses the last consumable again. Each one can be repeated once.</td></tr>
-<tr><td>Hand of fate</td><td>Artifact</td><td>Adds 1 option to the current item choice.</td></tr>
-<tr><td>Lucky coin</td><td>Artifact</td><td>Rerolls the current choices into items of a higher rarity.</td></tr>
-<tr><td>Magic staff</td><td>Artifact</td><td>Restores 1 empty heart.</td></tr>
-<tr><td>Metal detector</td><td>Artifact</td><td>Locks 10 random mines.</td></tr>
-<tr><td>Meteor</td><td>Artifact</td><td>Destroys the selected cell.<span class="note">Note: Also works on <a href="#keepers">shopkeepers</a>.</span></td></tr>
-<tr><td>Scythe</td><td>Artifact</td><td>Resolves 3 random rows.</td></tr>
-<tr><td>Smoke bomb</td><td>Artifact</td><td>Leaves the current stage. It counts as done, without gold or rewards.</td></tr>
-<tr><td>Stacked deck</td><td>Artifact</td><td>Rerolls item selections.</td></tr>
-<tr><td>Tuning fork</td><td>Artifact</td><td>Shows the number of mines in the selected cell&#x27;s row and column.</td></tr>
-<tr><td>War banner</td><td>Artifact</td><td>Locks 8 mines next to open numbers.<span class="note">Note: The <a href="#classes/veteran">Veteran</a>'s starting artifact.</span></td></tr>
-<tr><td>Wayfinder</td><td>Artifact</td><td>Opens the rooms next to the stage selected on the map.</td></tr>
-<tr><td>Blinding seal</td><td>Curse</td><td>HUD is hidden.</td></tr>
-<tr><td>Crooked gaze</td><td>Curse</td><td>The board contains 1 extra type of number that counts neighbours differently.</td></tr>
-<tr><td>Darkening veil</td><td>Curse</td><td>Limits your field of vision.</td></tr>
-<tr><td>Decaying ground</td><td>Curse</td><td>The board will be missing 10% of its cells.</td></tr>
-<tr><td>Hoarfrost</td><td>Curse</td><td>Freezes 3 random relics.</td></tr>
-<tr><td>Hollow mirror</td><td>Curse</td><td>Resolve two boards where every action is reflected on the other.<span class="note">Note: The game gets 100 tries instead of 50 to remove <a href="#guessing">guesses</a>.</span></td></tr>
-<tr><td>Leaden veins</td><td>Curse</td><td>The board contains 1 type of heavier mine.</td></tr>
-<tr><td>Madness sigil</td><td>Curse</td><td>Numbers are shuffled.</td></tr>
-<tr><td>Spreading doom</td><td>Curse</td><td>Mines destroy cells over a wider area.</td></tr>
-<tr><td>Tainted soil</td><td>Curse</td><td>The board contains 3 poisoned cells that give poison when clicked.</td></tr>
-<tr><td>Warped ground</td><td>Curse</td><td>The board takes an unusual shape.</td></tr>
-<tr><td>Blasphemy</td><td>Trait</td><td>Every ordinary stage is cursed, and cursed stages always offer items.<span class="note">Note: The <a href="#classes/heretic">Heretic</a>'s trait.</span></td></tr>
-<tr><td>Foresight</td><td>Trait</td><td>Every stage starts with 3 safe cells marked.<span class="note">Note: The <a href="#classes/oracle">Oracle</a>'s trait.</span></td></tr>
-<tr><td>Harvest</td><td>Trait</td><td>Every 3rd stage cleared grants 1 blue heart.<span class="note">Note: The <a href="#classes/reaper">Reaper</a>'s trait.</span></td></tr>
-<tr><td>Steadfast</td><td>Trait</td><td>Clearing a stage without taking damage repairs 1 shield. Floors have no blacksmith.<span class="note">Note: The <a href="#classes/sentinel">Sentinel</a>'s trait.</span></td></tr>
-<tr><td>Tactician</td><td>Trait</td><td>Chords never count as clicks, but normal clicks count double.<span class="note">Note: The <a href="#classes/veteran">Veteran</a>'s trait.</span></td></tr>
-<tr><td>Wholesale</td><td>Trait</td><td>Shop slots restock after each purchase.<span class="note">Note: The <a href="#classes/gambler">Gambler</a>'s trait.</span></td></tr>
-<tr><td>Blue heart</td><td>Other</td><td>Lost permanently upon taking damage.</td></tr>
-<tr><td>Chest</td><td>Other</td><td>Contains random items; hidden and revealed on the map after completing all adjacent stages.</td></tr>
-<tr><td>Cursed heart</td><td>Other</td><td>Grants a curse upon breaking.</td></tr>
-<tr><td>Gold cell</td><td>Other</td><td>A cell that grants gold when revealed.</td></tr>
-<tr><td>Golden heart</td><td>Other</td><td>Consumes 15 gold upon breaking.</td></tr>
-<tr><td>Locked mine</td><td>Other</td><td>Permanently flags the mine and can no longer be clicked. Doesn&#x27;t count towards the flags used for bonuses and effects.</td></tr>
-<tr><td>Shield</td><td>Other</td><td>Stays broken until repaired.</td></tr></tbody></table>
+<table class="items"><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody id="rows"><tr><td><div class="nm"><span class="ic"></span>Abacus</div></td><td>Relic</td><td>The Efficiency bonus grants 3 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Ancient sigil</div></td><td>Relic</td><td>Something awaits ahead.<span class="note">Note: Comes in 3 parts from crypts and opens the <a href="#alternate">alternate world</a>.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/artifact_voucher.png" alt="" width="32" height="32"></span>Artifact voucher</div></td><td>Relic</td><td>Shops offer 1 artifact.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Begging bowl</div></td><td>Relic</td><td>Every stage offers items. Stages no longer pay gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Blast charm</div></td><td>Relic</td><td>When a mine explodes, safely reveals the cells around the blast.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/blue_key.png" alt="" width="32" height="32"></span>Blue key</div></td><td>Relic</td><td>Items in chests will always be rare or higher.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/bottomless_chest.png" alt="" width="32" height="32"></span>Bottomless chest</div></td><td>Relic</td><td>Chests contain twice as many items.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/cartographers_pin.png" alt="" width="32" height="32"></span>Cartographer&#x27;s pin</div></td><td>Relic</td><td>1 more stage on each floor offers items.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/chain_reaction.png" alt="" width="32" height="32" class="big"></span>Chain reaction</div></td><td>Relic</td><td>Chords spread to every number they reveal.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/chord_nullifier.png" alt="" width="32" height="32"></span>Chord nullifier</div></td><td>Relic</td><td>Chords can be used without counting as a click.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/counting_lens.png" alt="" width="32" height="32"></span>Counting lens</div></td><td>Relic</td><td>Displays the number of mines for each column and row.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Crown of thorns</div></td><td>Relic</td><td>Cursed hearts never grant curses.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/cursed_idol.png" alt="" width="32" height="32"></span>Cursed idol</div></td><td>Relic</td><td>Cursed stages always offer items.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/daredevil_charm.png" alt="" width="32" height="32"></span>Daredevil&#x27;s charm</div></td><td>Relic</td><td>The Clean flags bonus grants 3 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/defenders_oath.png" alt="" width="32" height="32"></span>Defender&#x27;s oath</div></td><td>Relic</td><td>Grants 1 shield for every 3 stage rewards skipped.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/discount_voucher.png" alt="" width="32" height="32"></span>Discount voucher</div></td><td>Relic</td><td>Discounts shop items by 10%.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/divine_blessing.png" alt="" width="32" height="32"></span>Divine blessing</div></td><td>Relic</td><td>Guardian stages have 1 less curse. (can&#x27;t go below 1)</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Double tap</div></td><td>Relic</td><td>Revealing a 2 doesn&#x27;t count as a click.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/dragons_hoard.png" alt="" width="32" height="32"></span>Dragon&#x27;s hoard</div></td><td>Relic</td><td>Gold cells on cursed stages give 1 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/extra_coin.png" alt="" width="32" height="32"></span>Extra coin</div></td><td>Relic</td><td>Adds 1 gold cell to every stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/feather_charm.png" alt="" width="32" height="32"></span>Feather charm</div></td><td>Relic</td><td>Mines deal 1 less damage, down to a minimum of 1.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/flag_nullifier.png" alt="" width="32" height="32"></span>Flag nullifier</div></td><td>Relic</td><td>Flags can be used without counting as a click.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/fortune_idol.png" alt="" width="32" height="32"></span>Fortune idol</div></td><td>Relic</td><td>Gold earned is doubled.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/four_leaf_clover.png" alt="" width="32" height="32"></span>Four-leaf clover</div></td><td>Relic</td><td>Increases the odds of finding higher-rarity items.<span class="note">Note: +10 Luck. <a href="#luck">Luck</a></span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/ggez.png" alt="" width="32" height="32"></span>GGEZ</div></td><td>Relic</td><td>All stages have a difficulty of 1. You can&#x27;t get any hearts anymore.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/gold_tooth.png" alt="" width="32" height="32"></span>Gold tooth</div></td><td>Relic</td><td>Breaking a golden heart consumes 5 less gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/grave_goods.png" alt="" width="32" height="32"></span>Grave goods</div></td><td>Relic</td><td>Crypt relics are always rare or higher.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/grave_pass.png" alt="" width="32" height="32"></span>Grave pass</div></td><td>Relic</td><td>Crypts are free to enter.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/grave_robbers_sack.png" alt="" width="32" height="32"></span>Grave robber&#x27;s sack</div></td><td>Relic</td><td>Crypt rewards offer 1 more relic, and you can pick 1 more.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/green_apple.png" alt="" width="32" height="32"></span>Green apple</div></td><td>Relic</td><td>Doubles the amount of red hearts gained.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/green_key.png" alt="" width="32" height="32"></span>Green key</div></td><td>Relic</td><td>Items in chests will always be uncommon or higher.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/grid_extender.png" alt="" width="32" height="32"></span>Grid extender</div></td><td>Relic</td><td>Stage boards have 2 more columns.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Guardian&#x27;s beacon</div></td><td>Relic</td><td>The guardian stage is visible from the start of each floor.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/guiding_flames.png" alt="" width="32" height="32" class="big"></span>Guiding flames</div></td><td>Relic</td><td>You can pick 1 more item on stage rewards.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/haste_charm.png" alt="" width="32" height="32"></span>Haste charm</div></td><td>Relic</td><td>Removes 10 seconds from the timer at the start of each stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/hawk_eye.png" alt="" width="32" height="32"></span>Hawk eye</div></td><td>Relic</td><td>The first click of every stage always lands on an open area.<span class="note">Note: <a href="#classes/oracle">Oracle</a>, <a href="#classes/gambler">Gambler</a>, <a href="#classes/sentinel">Sentinel</a> and <a href="#classes/reaper">Reaper</a> start with it.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Hermit&#x27;s lantern</div></td><td>Relic</td><td>Skipping stage rewards restores all empty hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Holy incense</div></td><td>Relic</td><td>The first altar offering on each floor also removes 1 curse from every stage of that floor.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/insight_glasses.png" alt="" width="32" height="32"></span>Insight glasses</div></td><td>Relic</td><td>Reveals the curses of any stage.<span class="note">Note: <a href="#classes/oracle">Oracle</a> and <a href="#classes/gambler">Gambler</a> start with it.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/key_ring.png" alt="" width="32" height="32"></span>Key ring</div></td><td>Relic</td><td>Vaults open with a single skeleton key.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/kindling.png" alt="" width="32" height="32"></span>Kindling</div></td><td>Relic</td><td>Bonfires are stronger.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/lightning_rod.png" alt="" width="32" height="32"></span>Lightning rod</div></td><td>Relic</td><td>Ordinary stages have 1 less curse. Guardian stages have 1 more curse.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/loyalty_card.png" alt="" width="32" height="32"></span>Loyalty card</div></td><td>Relic</td><td>Every 4th shop purchase costs 25% less.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/lucky_three.png" alt="" width="32" height="32" class="big"></span>Lucky three</div></td><td>Relic</td><td>A gold cell on a 3 gives 3 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/mana_band.png" alt="" width="32" height="32"></span>Mana band</div></td><td>Relic</td><td>Charges your artifact by 1 at the start of each stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/marking_chalk.png" alt="" width="32" height="32"></span>Marking chalk</div></td><td>Relic</td><td>Flagging a number flags the hidden cells around it, if they can only be mines.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/mine_sweeper.png" alt="" width="32" height="32"></span>Mine sweeper</div></td><td>Relic</td><td>Stages contain 1 less mine.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/nomads_pack.png" alt="" width="32" height="32"></span>Nomad&#x27;s pack</div></td><td>Relic</td><td>Floors have no blacksmith. Shop items cost 20% less.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/pack_mule.png" alt="" width="32" height="32"></span>Pack mule</div></td><td>Relic</td><td>Every 4th stage cleared grants an Extra carrot.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/parrying_dagger.png" alt="" width="32" height="32"></span>Parrying dagger</div></td><td>Relic</td><td>When a shield breaks, locks a random mine.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/powder_keg.png" alt="" width="32" height="32"></span>Powder keg</div></td><td>Relic</td><td>Every 3rd mine that explodes locks a random mine.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/prayer_beads.png" alt="" width="32" height="32"></span>Prayer beads</div></td><td>Relic</td><td>Each altar offering charges your artifact by 1.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/price_tag.png" alt="" width="32" height="32"></span>Price tag</div></td><td>Relic</td><td>Shop rerolls always cost 15 gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/prism_heart.png" alt="" width="32" height="32" class="big"></span>Prism heart</div></td><td>Relic</td><td>Doubles the blue hearts, golden hearts and cursed hearts gained.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/pristine_gem.png" alt="" width="32" height="32"></span>Pristine gem</div></td><td>Relic</td><td>The Perfect game bonus grants 3 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/prospectors_pick.png" alt="" width="32" height="32" class="big"></span>Prospector&#x27;s pick</div></td><td>Relic</td><td>A gold cell opened with a chord gives 2 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/pure_blessing.png" alt="" width="32" height="32"></span>Pure blessing</div></td><td>Relic</td><td>Every stage has 1 fewer curse.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/purple_key.png" alt="" width="32" height="32"></span>Purple key</div></td><td>Relic</td><td>Items in chests will always be epic or higher.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/rabbits_foot.png" alt="" width="32" height="32"></span>Rabbit&#x27;s foot</div></td><td>Relic</td><td>Every 3rd cursed heart breaks without granting a curse.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/rare_candy.png" alt="" width="32" height="32"></span>Rare candy</div></td><td>Relic</td><td>Discover effects offer 1 more choice.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Relic magnet</div></td><td>Relic</td><td>Chests always contain a relic.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/relic_voucher.png" alt="" width="32" height="32"></span>Relic voucher</div></td><td>Relic</td><td>Shops have 1 more relic.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/reliquary.png" alt="" width="32" height="32"></span>Reliquary</div></td><td>Relic</td><td>Vaults always contain only relics.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/sacrificial_blade.png" alt="" width="32" height="32"></span>Sacrificial blade</div></td><td>Relic</td><td>Each altar offering consumes only 1 heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/safe_start.png" alt="" width="32" height="32"></span>Safe start</div></td><td>Relic</td><td>Prevents all damage from the first 5 clicks in a stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/scrap_seller.png" alt="" width="32" height="32"></span>Scrap seller</div></td><td>Relic</td><td>Grants 5 gold when a mine explodes.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/seekers_compass.png" alt="" width="32" height="32"></span>Seeker&#x27;s compass</div></td><td>Relic</td><td>Adds 1 chest indicator to the map.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/single_tap.png" alt="" width="32" height="32"></span>Single tap</div></td><td>Relic</td><td>Revealing a 1 doesn&#x27;t count as a click.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/skeleton_key.png" alt="" width="32" height="32"></span>Skeleton key</div></td><td>Relic</td><td>Opens vaults.<span class="note">Note: A vault needs 2, or 1 with the Key ring.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/spiders_web.png" alt="" width="32" height="32"></span>Spider&#x27;s web</div></td><td>Relic</td><td>Gaining a curse charges your artifact by 1.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/stopwatch.png" alt="" width="32" height="32"></span>Stopwatch</div></td><td>Relic</td><td>The Fast sweep bonus grants 3 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/storm_cell.png" alt="" width="32" height="32"></span>Storm cell</div></td><td>Relic</td><td>Charges your artifact by 1 upon taking damage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/supply_voucher.png" alt="" width="32" height="32"></span>Supply voucher</div></td><td>Relic</td><td>Shops have 1 more consumable.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/swift_hands.png" alt="" width="32" height="32"></span>Swift hands</div></td><td>Relic</td><td>Removes 5 clicks at the start of each stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/temporal_hourglass.png" alt="" width="32" height="32"></span>Temporal hourglass</div></td><td>Relic</td><td>Slows the timer by 10%.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/tinkers_oil.png" alt="" width="32" height="32"></span>Tinker&#x27;s oil</div></td><td>Relic</td><td>Charges your artifact by 1 with each repair at the blacksmith.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Triple tap</div></td><td>Relic</td><td>Revealing a 3 doesn&#x27;t count as a click.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Valor token</div></td><td>Relic</td><td>Increases stages&#x27; difficulty by 1.<span class="note">Note: Possibly unused. The game has text for it, but we found no item data.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/vault_deed.png" alt="" width="32" height="32"></span>Vault deed</div></td><td>Relic</td><td>Every floor has a vault.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/whetstone.png" alt="" width="32" height="32"></span>Whetstone</div></td><td>Relic</td><td>Blacksmith repairs cost 5 less gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/white_flag.png" alt="" width="32" height="32"></span>White flag</div></td><td>Relic</td><td>Decreases stages&#x27; difficulty by 1.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Wrecker&#x27;s hammer</div></td><td>Relic</td><td>Breaking a relic charges your artifact by 2.<span class="note">Note: See <a href="#relics">breaking relics</a>.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/absolution.png" alt="" width="32" height="32"></span>Absolution</div></td><td>Consumable</td><td>Removes 2 curses you hold of your choice.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/alchemists_case.png" alt="" width="32" height="32"></span>Alchemist&#x27;s case</div></td><td>Consumable</td><td>Discover a rare consumable.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/antidote.png" alt="" width="32" height="32"></span>Antidote</div></td><td>Consumable</td><td>Removes 1 poison.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/blood_coins.png" alt="" width="32" height="32" class="big"></span>Blood coins</div></td><td>Consumable</td><td>Deals 1 damage. Grants 15 gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Coined heart</div></td><td>Consumable</td><td>Grants 1 golden heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/echo_egg.png" alt="" width="32" height="32" class="big"></span>Echo egg</div></td><td>Consumable</td><td>Breaks a stackable relic of your choice. Grants an Egg that contains 2 copies of it.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Echo orb</div></td><td>Consumable</td><td>Duplicates a stackable relic of your choice.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/elixir.png" alt="" width="32" height="32"></span>Elixir</div></td><td>Consumable</td><td>Grants 1 empty heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/enhanced_elixir.png" alt="" width="32" height="32" class="big"></span>Enhanced elixir</div></td><td>Consumable</td><td>Grants 1 empty heart, then restores 1 empty heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/enhanced_potion.png" alt="" width="32" height="32" class="big"></span>Enhanced potion</div></td><td>Consumable</td><td>Restores 2 empty hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/eternal_relic.png" alt="" width="32" height="32"></span>Eternal relic</div></td><td>Consumable</td><td>Discover an uncommon relic.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/exorcism.png" alt="" width="32" height="32"></span>Exorcism</div></td><td>Consumable</td><td>Removes a curse you hold of your choice.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Gambler&#x27;s oath</div></td><td>Consumable</td><td>Grants 2 golden hearts and 1 cursed heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/garage_sale.png" alt="" width="32" height="32"></span>Garage sale</div></td><td>Consumable</td><td>Breaks a relic of your choice. Grants 20 gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/gilding.png" alt="" width="32" height="32"></span>Gilding</div></td><td>Consumable</td><td>Consumes 2 golden hearts. Grants a Fortune idol.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/gold_pouch.png" alt="" width="32" height="32" class="big"></span>Gold pouch</div></td><td>Consumable</td><td>Grants 10 gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/gold_vein.png" alt="" width="32" height="32"></span>Gold vein</div></td><td>Consumable</td><td>Grants 2 golden hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/golden_hope.png" alt="" width="32" height="32"></span>Golden hope</div></td><td>Consumable</td><td>Grants 3 gold for each empty heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/herbalists_satchel.png" alt="" width="32" height="32"></span>Herbalist&#x27;s satchel</div></td><td>Consumable</td><td>Discover an uncommon consumable.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/identity_theft.png" alt="" width="32" height="32"></span>Identity theft</div></td><td>Consumable</td><td>Discover a new trait.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/knights_vow.png" alt="" width="32" height="32"></span>Knight&#x27;s vow</div></td><td>Consumable</td><td>Consumes 2 blue hearts. Grants 1 shield.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/leeches.png" alt="" width="32" height="32"></span>Leeches</div></td><td>Consumable</td><td>Deals 1 damage. Removes all poison.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/loan.png" alt="" width="32" height="32"></span>Loan</div></td><td>Consumable</td><td>Grants 50 gold and Debt.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/magic_elixir.png" alt="" width="32" height="32" class="big"></span>Magic elixir</div></td><td>Consumable</td><td>Grants 3 empty hearts, then restores all empty hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/magic_potion.png" alt="" width="32" height="32" class="big"></span>Magic potion</div></td><td>Consumable</td><td>Restores all empty hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/mana_catalyst.png" alt="" width="32" height="32"></span>Mana catalyst</div></td><td>Consumable</td><td>Adds 1 empty charge to your artifact.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/mana_elixir.png" alt="" width="32" height="32"></span>Mana elixir</div></td><td>Consumable</td><td>Charges your artifact by 3.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/mana_potion.png" alt="" width="32" height="32"></span>Mana potion</div></td><td>Consumable</td><td>Charges your artifact by 2.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Mana sacrifice</div></td><td>Consumable</td><td>Consumes all artifact charges. Grants 1 empty heart per lost charge.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/mana_source.png" alt="" width="32" height="32"></span>Mana source</div></td><td>Consumable</td><td>Fully charges your artifact.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/mana_vial.png" alt="" width="32" height="32"></span>Mana vial</div></td><td>Consumable</td><td>Charges your artifact by 1.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/needle.png" alt="" width="32" height="32"></span>Needle</div></td><td>Consumable</td><td>Consumes 1 red heart. Grants 3 blue hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/old_relic.png" alt="" width="32" height="32"></span>Old relic</div></td><td>Consumable</td><td>Discover a common relic.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/panacea.png" alt="" width="32" height="32" class="big"></span>Panacea</div></td><td>Consumable</td><td>Removes all poison.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/patched_shield.png" alt="" width="32" height="32"></span>Patched shield</div></td><td>Consumable</td><td>Grants 1 broken shield.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/pieces_o_eight.png" alt="" width="32" height="32"></span>Pieces o&#x27; Eight</div></td><td>Consumable</td><td>Grants 8 gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Pill</div></td><td>Consumable</td><td>???<span class="note">Note: Randomly +1 or −1 Luck. <a href="#luck">Luck</a></span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/player_madness.png" alt="" width="32" height="32"></span>Player madness</div></td><td>Consumable</td><td>Removes all hearts but one. Removes all shields. Breaks all relics. Grants GGEZ.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/potion.png" alt="" width="32" height="32"></span>Potion</div></td><td>Consumable</td><td>Restores 1 empty heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Purifying candle</div></td><td>Consumable</td><td>Removes 1 cursed heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Purifying rite</div></td><td>Consumable</td><td>Removes all cursed hearts. Grants 1 empty heart for each one removed.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Renewal orb</div></td><td>Consumable</td><td>Breaks a relic of your choice, then discover a new relic.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/runed_relic.png" alt="" width="32" height="32"></span>Runed relic</div></td><td>Consumable</td><td>Discover an epic relic.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/sacred_relic.png" alt="" width="32" height="32"></span>Sacred relic</div></td><td>Consumable</td><td>Discover a rare relic.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/shield.png" alt="" width="32" height="32"></span>Shield</div></td><td>Consumable</td><td>Grants 1 shield.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Shuffle orb</div></td><td>Consumable</td><td>Replaces each relic with a random relic of the same rarity.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Shuffle stone</div></td><td>Consumable</td><td>Replaces a random relic with a random relic of the same rarity.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/soul.png" alt="" width="32" height="32"></span>Soul</div></td><td>Consumable</td><td>Grants 1 blue heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/soul_bloom.png" alt="" width="32" height="32" class="big"></span>Soul bloom</div></td><td>Consumable</td><td>Destroys all empty hearts. Grants 2 blue hearts for each lost heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/soul_cluster.png" alt="" width="32" height="32" class="big"></span>Soul cluster</div></td><td>Consumable</td><td>Grants 3 blue hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/soul_coins.png" alt="" width="32" height="32" class="big"></span>Soul coins</div></td><td>Consumable</td><td>Consumes all gold. Grants 1 blue heart for every 10 gold lost.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Tainted coin</div></td><td>Consumable</td><td>Grants 5 gold and 1 cursed heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/will_o_wisp.png" alt="" width="32" height="32"></span>Will-o&#x27;-wisp</div></td><td>Consumable</td><td>Restores empty hearts, consuming 1 blue heart for each one restored.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/amphora_of_time.png" alt="" width="32" height="32"></span>Amphora of time</div></td><td>Blessing</td><td>The timer runs 5 times slower on the next stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Apprentice&#x27;s scroll</div></td><td>Blessing</td><td>The next stage rewards are uncommon or higher.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/backorder.png" alt="" width="32" height="32"></span>Backorder</div></td><td>Blessing</td><td>The next shop reroll also restocks bought slots.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/bottled_fairy.png" alt="" width="32" height="32"></span>Bottled fairy</div></td><td>Blessing</td><td>Restores all empty hearts after the next guardian stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Bronze card</div></td><td>Blessing</td><td>All purchases during the next shop visit cost 10% less.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/bulwark_charm.png" alt="" width="32" height="32"></span>Bulwark charm</div></td><td>Blessing</td><td>Blocks the next damage you take on a stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/cottage.png" alt="" width="32" height="32"></span>Cottage</div></td><td>Blessing</td><td>The next 3 stages have 1 less difficulty.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/debt.png" alt="" width="32" height="32"></span>Debt</div></td><td>Blessing</td><td>No gold cells and no bonuses for the next 5 stages.<span class="note">Note: Also makes <a href="#challenges">challenges</a> pay nothing.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/dice_shard.png" alt="" width="32" height="32"></span>Dice shard</div></td><td>Blessing</td><td>The next shop reroll costs nothing.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/egg.png" alt="" width="32" height="32"></span>Egg</div></td><td>Blessing</td><td>Contains 2 copies of a relic. Hatches after 3 stages.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/extra_carrot.png" alt="" width="32" height="32"></span>Extra carrot</div></td><td>Blessing</td><td>The next stage rewards show 1 more option.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Extra flags</div></td><td>Blessing</td><td>Flags don&#x27;t count as clicks on the next stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/ferrymans_coin.png" alt="" width="32" height="32"></span>Ferryman&#x27;s coin</div></td><td>Blessing</td><td>Restores 1 empty heart upon death, then it breaks.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/fortunes_bell.png" alt="" width="32" height="32"></span>Fortune&#x27;s bell</div></td><td>Blessing</td><td>The next guardian stage has 1 less curse.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/golden_ticket.png" alt="" width="32" height="32"></span>Golden ticket</div></td><td>Blessing</td><td>The next shop visit offers 1 artifact.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Grave candle</div></td><td>Blessing</td><td>The next crypt is free to enter.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/guiding_light.png" alt="" width="32" height="32"></span>Guiding light</div></td><td>Blessing</td><td>You can pick 1 more item from the next stage rewards.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/healing_salve.png" alt="" width="32" height="32"></span>Healing salve</div></td><td>Blessing</td><td>Restores 1 empty heart at the start of each of the next 3 stages.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/holy_water.png" alt="" width="32" height="32"></span>Holy water</div></td><td>Blessing</td><td>The next stage has 1 less curse.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/legendary_scroll.png" alt="" width="32" height="32"></span>Legendary scroll</div></td><td>Blessing</td><td>Stage rewards always contain legendary items. Breaks when you pick one of them.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/mana_well.png" alt="" width="32" height="32"></span>Mana well</div></td><td>Blessing</td><td>Charges your artifact by 1 at the start of each of the next 3 stages.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/martyrs_token.png" alt="" width="32" height="32"></span>Martyr&#x27;s token</div></td><td>Blessing</td><td>The next altar offering consumes no hearts.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/masters_hammer.png" alt="" width="32" height="32"></span>Master&#x27;s hammer</div></td><td>Blessing</td><td>The next shield repair at the blacksmith is free.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Ocarina</div></td><td>Blessing</td><td>Chords don&#x27;t count as clicks on the next stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/phoenix_feather.png" alt="" width="32" height="32"></span>Phoenix feather</div></td><td>Blessing</td><td>Restores all empty hearts upon death, then it breaks.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Phoenix tear</div></td><td>Blessing</td><td>Restores 3 empty hearts upon death, then it breaks.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/poison.png" alt="" width="32" height="32"></span>Poison</div></td><td>Blessing</td><td>Deals 1 damage at the start of the next stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/protective_umbrella.png" alt="" width="32" height="32"></span>Protective umbrella</div></td><td>Blessing</td><td>The first click of the next stage always lands on an open area.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/purging_stone.png" alt="" width="32" height="32" class="big"></span>Purging stone</div></td><td>Blessing</td><td>Removes all curses from the next stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Scholar&#x27;s scroll</div></td><td>Blessing</td><td>The next stage rewards are rare or higher.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/secret_passage.png" alt="" width="32" height="32"></span>Secret passage</div></td><td>Blessing</td><td>Normal clicks don&#x27;t count on the next stage.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/shovel.png" alt="" width="32" height="32"></span>Shovel</div></td><td>Blessing</td><td>The next stage has 2 more rows.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Silver card</div></td><td>Blessing</td><td>All purchases during the next shop visit cost 50% less.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/super_star.png" alt="" width="32" height="32"></span>Super star</div></td><td>Blessing</td><td>Prevents all damage on the next stage until the timer reaches 10 seconds.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/surveyors_map.png" alt="" width="32" height="32"></span>Surveyor&#x27;s map</div></td><td>Blessing</td><td>The next stage displays the number of mines for each column and row.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/tent.png" alt="" width="32" height="32"></span>Tent</div></td><td>Blessing</td><td>The next stage has 1 less difficulty.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/tip_jar.png" alt="" width="32" height="32"></span>Tip jar</div></td><td>Blessing</td><td>Each bonus of the next stage grants 3 more gold.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Tireless anvil</div></td><td>Blessing</td><td>The next repair at the blacksmith fixes all broken shields.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/tools_of_the_trade.png" alt="" width="32" height="32"></span>Tools of the trade</div></td><td>Blessing</td><td>The next stage has 3 fewer mines.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/aegis_shard.png" alt="" width="32" height="32"></span>Aegis shard</div></td><td>Artifact</td><td>Repairs 1 shield.<span class="note">Note: The <a href="#classes/sentinel">Sentinel</a>'s starting artifact.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/alchemy_set.png" alt="" width="32" height="32"></span>Alchemy set</div></td><td>Artifact</td><td>Turns the current item choice into relics.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/black_grimoire.png" alt="" width="32" height="32"></span>Black grimoire</div></td><td>Artifact</td><td>Lifts the curses of the stage selected on the map.<span class="note">Note: The <a href="#classes/heretic">Heretic</a>'s starting artifact.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/censer.png" alt="" width="32" height="32"></span>Censer</div></td><td>Artifact</td><td>Consumes 1 blue heart. Clears the area within a radius of 1 around the selected cell.<span class="note">Note: The <a href="#classes/reaper">Reaper</a>'s starting artifact.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/cleansing_bell.png" alt="" width="32" height="32"></span>Cleansing bell</div></td><td>Artifact</td><td>Removes a random curse you hold.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Crystal ball</div></td><td>Artifact</td><td>Reveals 15 random cells.<span class="note">Note: The <a href="#classes/oracle">Oracle</a>'s starting artifact.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/devils_dice.png" alt="" width="32" height="32"></span>Devil&#x27;s dice</div></td><td>Artifact</td><td>Throws a die onto a random cell on screen. Resolves an area around it based on the number rolled.<span class="note">Note: The <a href="#classes/gambler">Gambler</a>'s starting artifact.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/drill.png" alt="" width="32" height="32"></span>Drill</div></td><td>Artifact</td><td>Resolves 3 random columns.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/echo_stone.png" alt="" width="32" height="32"></span>Echo stone</div></td><td>Artifact</td><td>Uses the last consumable again. Each one can be repeated once.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Hand of fate</div></td><td>Artifact</td><td>Adds 1 option to the current item choice.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/lucky_coin.png" alt="" width="32" height="32"></span>Lucky coin</div></td><td>Artifact</td><td>Rerolls the current choices into items of a higher rarity.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/magic_staff.png" alt="" width="32" height="32"></span>Magic staff</div></td><td>Artifact</td><td>Restores 1 empty heart.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/metal_detector.png" alt="" width="32" height="32"></span>Metal detector</div></td><td>Artifact</td><td>Locks 10 random mines.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/meteor.png" alt="" width="32" height="32"></span>Meteor</div></td><td>Artifact</td><td>Destroys the selected cell.<span class="note">Note: Also works on <a href="#keepers">shopkeepers</a>.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/scythe.png" alt="" width="32" height="32"></span>Scythe</div></td><td>Artifact</td><td>Resolves 3 random rows.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/smoke_bomb.png" alt="" width="32" height="32"></span>Smoke bomb</div></td><td>Artifact</td><td>Leaves the current stage. It counts as done, without gold or rewards.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/stacked_deck.png" alt="" width="32" height="32"></span>Stacked deck</div></td><td>Artifact</td><td>Rerolls item selections.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Tuning fork</div></td><td>Artifact</td><td>Shows the number of mines in the selected cell&#x27;s row and column.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/war_banner.png" alt="" width="32" height="32"></span>War banner</div></td><td>Artifact</td><td>Locks 8 mines next to open numbers.<span class="note">Note: The <a href="#classes/veteran">Veteran</a>'s starting artifact.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/wayfinder.png" alt="" width="32" height="32"></span>Wayfinder</div></td><td>Artifact</td><td>Opens the rooms next to the stage selected on the map.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Blinding seal</div></td><td>Curse</td><td>HUD is hidden.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/crooked_gaze.png" alt="" width="32" height="32" class="big"></span>Crooked gaze</div></td><td>Curse</td><td>The board contains 1 extra type of number that counts neighbours differently.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/darkening_veil.png" alt="" width="32" height="32" class="big"></span>Darkening veil</div></td><td>Curse</td><td>Limits your field of vision.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/decaying_ground.png" alt="" width="32" height="32" class="big"></span>Decaying ground</div></td><td>Curse</td><td>The board will be missing 10% of its cells.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Hoarfrost</div></td><td>Curse</td><td>Freezes 3 random relics.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/hollow_mirror.png" alt="" width="32" height="32" class="big"></span>Hollow mirror</div></td><td>Curse</td><td>Resolve two boards where every action is reflected on the other.<span class="note">Note: The game gets 100 tries instead of 50 to remove <a href="#guessing">guesses</a>.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Leaden veins</div></td><td>Curse</td><td>The board contains 1 type of heavier mine.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/madness_sigil.png" alt="" width="32" height="32" class="big"></span>Madness sigil</div></td><td>Curse</td><td>Numbers are shuffled.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/spreading_doom.png" alt="" width="32" height="32" class="big"></span>Spreading doom</div></td><td>Curse</td><td>Mines destroy cells over a wider area.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Tainted soil</div></td><td>Curse</td><td>The board contains 3 poisoned cells that give poison when clicked.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Warped ground</div></td><td>Curse</td><td>The board takes an unusual shape.</td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/kenney/blasphemy.png" alt="" width="32" height="32"></span>Blasphemy</div></td><td>Trait</td><td>Every ordinary stage is cursed, and cursed stages always offer items.<span class="note">Note: The <a href="#classes/heretic">Heretic</a>'s trait.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/foresight.png" alt="" width="32" height="32"></span>Foresight</div></td><td>Trait</td><td>Every stage starts with 3 safe cells marked.<span class="note">Note: The <a href="#classes/oracle">Oracle</a>'s trait.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Harvest</div></td><td>Trait</td><td>Every 3rd stage cleared grants 1 blue heart.<span class="note">Note: The <a href="#classes/reaper">Reaper</a>'s trait.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/steadfast.png" alt="" width="32" height="32"></span>Steadfast</div></td><td>Trait</td><td>Clearing a stage without taking damage repairs 1 shield. Floors have no blacksmith.<span class="note">Note: The <a href="#classes/sentinel">Sentinel</a>'s trait.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/tactician.png" alt="" width="32" height="32"></span>Tactician</div></td><td>Trait</td><td>Chords never count as clicks, but normal clicks count double.<span class="note">Note: The <a href="#classes/veteran">Veteran</a>'s trait.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"><img src="images/items/piiixl/wholesale.png" alt="" width="32" height="32"></span>Wholesale</div></td><td>Trait</td><td>Shop slots restock after each purchase.<span class="note">Note: The <a href="#classes/gambler">Gambler</a>'s trait.</span></td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Blue heart</div></td><td>Other</td><td>Lost permanently upon taking damage.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Chest</div></td><td>Other</td><td>Contains random items; hidden and revealed on the map after completing all adjacent stages.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Cursed heart</div></td><td>Other</td><td>Grants a curse upon breaking.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Gold cell</div></td><td>Other</td><td>A cell that grants gold when revealed.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Golden heart</div></td><td>Other</td><td>Consumes 15 gold upon breaking.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Locked mine</div></td><td>Other</td><td>Permanently flags the mine and can no longer be clicked. Doesn&#x27;t count towards the flags used for bonuses and effects.</td></tr>
+<tr><td><div class="nm"><span class="ic"></span>Shield</div></td><td>Other</td><td>Stays broken until repaired.</td></tr></tbody></table>
 </section>
 
 <section class="page" id="achievements">
@@ -707,11 +718,28 @@
 <tr><td><code>js/main.js</code></td><td>Menu, search, seed calculator and checklist</td></tr>
 <tr><td><a href="images/glyph-numbers.png"><code>images/glyph-numbers.png</code></a></td><td>The number symbols</td></tr>
 <tr><td><a href="images/favicon.svg"><code>images/favicon.svg</code></a></td><td>The icon in the browser tab</td></tr>
+<tr><td><code>images/items/</code></td><td>The item icons, in one folder per author. See the <a href="#credits">credits</a>.</td></tr>
 <tr><td><a href="data/items.md"><code>data/items.md</code></a> and <a href="data/items.csv"><code>data/items.csv</code></a></td><td>The item list</td></tr>
 <tr><td><code>tools/locked-room.py</code></td><td>The seed calculator for the terminal, run with <code>python3 tools/locked-room.py YOUR_SEED</code></td></tr>
 </tbody></table></div>
 <h2>Digging further</h2>
 <p>Minato is a Unity 6000.3.11f1 game compiled with IL2CPP. UnityPy reads its text and images, and AssetRipper should let you browse them. The logic is in <code>GameAssembly.so</code>, which needs a disassembler. Keep exports outside the game folder, because Steam updates can overwrite files there.</p>
+</section>
+
+<section class="page" id="credits">
+<h1>Credits</h1>
+<p class="lead">This is an unofficial fan wiki. Minato is made by <a href="https://noshuio.itch.io/minato">noshuio</a>, and the item descriptions and number symbols come from the game.</p>
+<h2>Item icons</h2>
+<div class="scroll"><table><thead><tr><th>Icons</th><th>Author</th><th>Licence</th><th>Changes</th></tr></thead><tbody>
+<tr><td>1-Bit Pack</td><td><a href="https://kenney.nl">Kenney</a></td><td><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></td><td>Coloured and layered the way the game shows them</td></tr>
+<tr><td><a href="https://piiixl.itch.io/1-bit-16px-icons-part-1">1-Bit Icons Part I</a> and <a href="https://piiixl.itch.io/1-bit-icons-part-2">Part II</a></td><td>piiixl</td><td><a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a></td><td>None, each icon is shown on its own</td></tr>
+</tbody></table></div>
+<h2>Why some icons are white or missing</h2>
+<ul>
+<li><b>White:</b> piiixl's licence doesn't allow sharing changed versions, so those icons don't have the game's colours.</li>
+<li><b>Missing:</b> the game's icon combines piiixl's art with other pieces, or uses art the game doesn't credit to anyone, which is probably the developer's own.</li>
+</ul>
+<p>The authors and licences come from the game's own <code>THIRD-PARTY-NOTICES.txt</code>.</p>
 </section>
 </main>
 <script src="js/main.js"></script>
