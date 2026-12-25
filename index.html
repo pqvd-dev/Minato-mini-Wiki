@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minato mini wiki</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="side">
+ <a class="brand" href="#home"><span class="g" style="background-position:-430px -10px"></span>Minato mini wiki</a>
+ <input id="q" type="search" placeholder="Search pages and items" aria-label="Search pages and items" autocomplete="off">
+ <ul id="hits" hidden></ul>
+ <nav aria-label="Wiki pages">
+  <a href="#home">Home</a>
+  <a href="#faq">FAQ</a>
+  <details>
+  <summary>How it works</summary>
+  <a href="#floors">Floors and board sizes</a>
+  <a href="#rooms">Rooms</a>
+  <a href="#challenges">Challenges</a>
+  <a href="#gold">Gold and bonuses</a>
+  <a href="#relics">Breaking relics</a>
+  <a href="#endless">Winning and endless mode</a>
+  <a href="#guessing">Guessing</a>
+  <a href="#luck">Luck and the pill</a>
+  </details>
+  <details>
+  <summary>Lists</summary>
+  <a href="#classes">Classes</a>
+  <a href="#items">Items</a>
+  <a href="#achievements">Achievements</a>
+  </details>
+  <details>
+  <summary>Behind it</summary>
+  <a href="#sources">How sure is this?</a>
+  </details>
+  <details>
+  <summary>Secrets</summary>
+  <a href="#alternate">Alternate world</a>
+  <a href="#locked">Locked room on A4</a>
+  <a href="#void">Void room</a>
+  <a href="#keepers">Killing shopkeepers</a>
+  </details>
+ </nav>
+</div>
+<main>
+
+<section class="page" id="home">
+<h1>Minato</h1>
+<p class="lead">Minato is a minesweeper roguelike by noshuio. You clear minefields one after another, collect items that bend the rules, and try to get through four floors in one run.</p>
+<h2>How a run works</h2>
+<ul>
+<li><b>Your class:</b> you pick one of six <a href="#classes">classes</a>, which decides what you start with.</li>
+<li><b>The map:</b> each floor is a map where every cell is a stage or a <a href="#rooms">room</a>. Clearing a stage unlocks the ones next to it.</li>
+<li><b>The goal:</b> find the guardian stage and beat it to reach the next floor. Beating the guardian on floor 4 wins the run.</li>
+<li><b>After that:</b> you can keep going in <a href="#endless">endless mode</a>, and there's a hidden <a href="#alternate">alternate world</a> to find.</li>
+</ul>
+<h2>How a stage works</h2>
+<ul>
+<li><b>Reveal every safe cell.</b> As in minesweeper, a number tells you how many mines surround it, diagonals included.</li>
+<li><b>A mine isn't an instant loss.</b> It costs you hearts, normally 1. The run ends when you have none left.</li>
+<li><b>Chords save clicks.</b> When a number has as many flags around it as it shows, select it to reveal the other cells around it.</li>
+<li><b>Curses change the rules.</b> Some stages have heavier mines, numbers that count differently, or two boards you play at once.</li>
+</ul>
+<h2>What you collect</h2>
+<ul>
+<li><b>Relics</b> are passive and last through the run.</li>
+<li><b>Consumables</b> have a one-time effect.</li>
+<li><b>Your artifact</b> is a powerful item you activate yourself, using charges.</li>
+<li><b>Gold</b> comes from <a href="#gold">stage bonuses and gold cells</a>, and buys items in shops.</li>
+</ul>
+<p>The full list is on the <a href="#items">items page</a>.</p>
+<h2>About this wiki</h2>
+<p>It covers what the game doesn't explain, found by reading its files. Start with the <a href="#faq">FAQ</a>. Almost nothing here has been tested in the running game, so check <a href="#sources">how sure is this?</a> before betting a run on it.</p>
+<p class="warn"><b>Spoilers:</b> the pages under "Secrets" explain the hidden world and the secret ending.</p>
+</section>
+
+<section class="page" id="faq">
+<h1>FAQ</h1>
+<div class="scroll"><table>
+<thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody>
+<tr><td>How do I enter the alternate world?</td><td>Collect 3 Ancient sigil parts, beat the floor 4 guardian, then choose Endless mode. <a href="#alternate">Steps</a></td></tr>
+<tr><td>How do I open the locked room on A4?</td><td>Do a secret three-step sequence. Your seed is enough to work it out. <a href="#locked">Calculator</a></td></tr>
+<tr><td>Is the alternate world worth it?</td><td>Yes: two achievements and an easier way to a high score. <a href="#alternate">What you get</a></td></tr>
+<tr><td>Why did a challenge give me no gold?</td><td>You missed its hidden condition, or you won and didn't notice the 3 gold. <a href="#challenges">Conditions</a></td></tr>
+<tr><td>Are boards always solvable without guessing?</td><td>No. The game tries to remove guesses, but can miss some. <a href="#guessing">Why</a></td></tr>
+<tr><td>What does the pill do?</td><td>+1 or −1 Luck at random. It barely matters. <a href="#luck">Luck</a></td></tr>
+<tr><td>I chose Endless mode by mistake. Do I lose the win?</td><td>No. The win is already saved, and starting a new run doesn't add a loss. <a href="#endless">Details</a></td></tr>
+<tr><td>How do I break relics?</td><td>Mainly at a bonfire, or with a few consumables. <a href="#relics">All the ways</a></td></tr>
+<tr><td>Can I really kill the blacksmith?</td><td>Yes, with the Meteor artifact. The shopkeeper, Devil and Angel too. <a href="#keepers">What happens</a></td></tr>
+</tbody></table></div>
+</section>
+
+<section class="page" id="alternate">
+<h1>Alternate world</h1>
+<p class="lead">A second set of floors, labelled A1, A2, A3 and so on, reached through a portal on floor 4.</p>
+<h2>How to get in</h2>
+<ol>
+<li><b>Collect the 3 parts of the Ancient sigil.</b> After you beat a <a href="#rooms">crypt</a> in the normal world, the next part is one of the reward choices. You have to pick it, which normally costs you that crypt's relic. Each floor should have one crypt, so by floor 4 you can only miss one.</li>
+<li><b>Beat the floor 4 guardian.</b> This <a href="#endless">counts as winning the run</a>, so the credits play.</li>
+<li><b>Choose Endless mode</b>, not the main menu, to return to the floor 4 map.</li>
+<li><b>Take the portal</b> next to the guardian's cell. It leads to A1.</li>
+</ol>
+<p class="warn"><b>Don't take the exit to floor 5 first.</b> The game only places the portal on floor 4, so you'd lose your chance for that run.</p>
+<h2>What you get</h2>
+<ul>
+<li><b>"Ascended"</b> when you enter A1, and <b>"We Need to Go Deeper"</b> when you enter A4. Customized runs don't count.</li>
+<li><b>A better floor record and score.</b> Each alternate floor counts as 4 higher, and every new floor is worth 150 points.</li>
+<li><b>Easier floors for the same credit.</b> Difficulty only rises by 2 floors. See <a href="#floors">floors</a>.</li>
+<li><b>The only way to the <a href="#void">void room</a></b> and its secret ending.</li>
+</ul>
+<h2>What you give up</h2>
+<ul>
+<li><b>Crypts on A1 to A4.</b> The "Empty rooms" and the locked room take their place, so you miss up to 4 relics. Crypts return on A5.</li>
+<li><b>Later item pools.</b> Items also follow the lower difficulty, so A1 offers floor 3 items.</li>
+</ul>
+<p>After A4, the only gains left are score and a higher floor record. We found no items or <a href="#classes">classes</a> exclusive to this world.</p>
+<p class="sure">Read in the code, not tested in the game.</p>
+</section>
+
+<section class="page" id="locked">
+<h1>Locked room on A4</h1>
+<p class="lead">It opens with a three-step sequence that changes every run. You can read it from the clues on A1 to A3, or work it out from your seed.</p>
+<div class="calc">
+<label for="seed">Your run's seed</label>
+<input id="seed" inputmode="numeric" placeholder="For example 123456789" autocomplete="off" aria-describedby="seedmsg">
+<div id="seedmsg" role="status"></div>
+</div>
+<h2>Reading the clues</h2>
+<p>A1, A2 and A3 each have a room labelled "Empty room". A1 is step 1, A2 is step 2 and A3 is step 3. The symbol on its map cell says <b>how many times</b>, and the picture inside says <b>what to do</b>:</p>
+<div class="scroll"><table><thead><tr><th>Picture</th><th>What to do on A4</th></tr></thead><tbody>
+<tr><td>Hand</td><td>Click the locked room</td></tr>
+<tr><td>Flag</td><td>Flag the locked room</td></tr>
+<tr><td>Key</td><td>Click the <b>Ancient sigil</b> in your relics (not a skeleton key)</td></tr>
+</tbody></table></div>
+<p>The number symbols:</p>
+<ul class="glyphs" id="glyphs"></ul>
+<h2>Opening it</h2>
+<ol>
+<li><b>Beat the A4 guardian.</b> The locked room only appears on the map after that. Don't take the exit to A5: the room doesn't exist there and you can't go back.</li>
+<li><b>Do the three steps in order on the A4 map</b>, repeating each one as many times as its number says.</li>
+<li><b>Stop and wait one second.</b> An extra input cancels it. A wrong one restarts the sequence, and so does leaving and reopening the map.</li>
+</ol>
+<p class="warn"><b>Know what's inside first.</b> Entering the <a href="#void">void room</a> removes your relics, artifact and shields, and saves immediately.</p>
+<p class="sure">Read in the code, not tested in the game. The calculator uses the same random number generator as the game, but hasn't been checked against a real run.</p>
+</section>
+
+<section class="page" id="void">
+<h1>Void room</h1>
+<p class="lead">"This is your last stop." One final stage behind the <a href="#locked">locked room on A4</a>. Clearing it is the secret ending.</p>
+<h2>The cost</h2>
+<p>Entering the stage takes all your relics, your artifact and your shields, leaves you with 1 heart, and saves right away. We found nothing that gives your items back.</p>
+<h2>The reward</h2>
+<ul>
+<li><b>Secret credits</b> with one extra line.</li>
+<li><b>A permanent border on your profile card.</b> Not on customized runs.</li>
+<li><b>A choice</b> between the main menu and endless mode.</li>
+</ul>
+<details><summary>Spoiler: show the extra line</summary><p>"There is no escape."</p></details>
+<p>There's no achievement, item or class for it, and it doesn't count as an extra win. Dying inside is a normal loss.</p>
+<h2>The planted 50/50</h2>
+<p>One random corner always holds a true guess. Two covered cells (<b>?</b>) are closed off by two mines, and exactly one of them is a mine:</p>
+<div class="board" role="img" aria-label="Corner pattern. Top row: unknown, unknown, mine. Second row: number, number, mine.">
+<span class="q">?</span><span class="q">?</span><span class="m">M</span><span class="x"></span><span class="x"></span>
+<span>n</span><span>n</span><span class="m">M</span><span class="x"></span><span class="x"></span>
+<span class="x"></span><span class="x"></span><span class="x"></span><span class="x"></span><span class="x"></span>
+</div>
+<p>Both numbers touch both unknown cells, so they can't tell you which one is the mine. The pattern can be mirrored or turned. With 1 heart, it's a coin flip unless you can reveal or survive a mine.</p>
+<p><b>Don't start in a corner:</b> the first-click protection doesn't move these mines.</p>
+<h2>Is it worth it?</h2>
+<p>Once, for the ending and the border. Skip it if you want a high score or a deep endless run.</p>
+<p class="sure">Read in the code, not tested in the game.</p>
+</section>
+
+<section class="page" id="keepers">
+<h1>Killing shopkeepers</h1>
+<p class="lead">The Meteor artifact "destroys the selected cell", and that includes the person running a room. Use it on their cell and they're dead for the rest of the run.</p>
+<div class="scroll"><table><thead><tr><th>Who</th><th>What you gain</th><th>What it costs</th></tr></thead><tbody>
+<tr><td><b>Shopkeeper</b></td><td>Everything in that shop becomes free</td><td>All shops are closed for the rest of the run, including that one once you leave</td></tr>
+<tr><td><b>Blacksmith</b></td><td>Repairs cost a relic instead of gold, at the <a href="#relics">Abandoned forge</a></td><td>No more repairs for gold</td></tr>
+<tr><td><b>Devil</b> (Blood pact)</td><td>Everything in that Blood pact becomes free</td><td>3 random curses, and no more Blood pacts</td></tr>
+<tr><td><b>Angel</b> (Angel's grace)</td><td>You can take all 3 relics instead of 1</td><td>All your hearts become cursed</td></tr>
+</tbody></table></div>
+<h2>When it's worth it</h2>
+<ul>
+<li><b>Shopkeeper:</b> late in the run, in a shop with items you really want. Take everything before you leave.</li>
+<li><b>Blacksmith:</b> only if you want to break relics, for example with Wrecker's hammer.</li>
+<li><b>Devil:</b> if the free items are worth 3 curses to you.</li>
+<li><b>Angel:</b> risky. A cursed heart gives you a curse when it breaks, but you get 2 extra relics of epic rarity or higher.</li>
+</ul>
+<p class="sure">Read in the code, not tested in the game. Try it first on a run you don't mind losing.</p>
+</section>
+
+<section class="page" id="floors">
+<h1>Floors and board sizes</h1>
+<p class="lead">The normal world has floors 1 to 4. After that you continue in endless mode, or go through the portal to the <a href="#alternate">alternate world</a>.</p>
+<h2>What alternate floors count as</h2>
+<div class="scroll"><table><thead><tr><th>Floor</th><th class="n">Counts as floor</th><th class="n">Difficulty and items of floor</th></tr></thead><tbody>
+<tr><td>A1</td><td class="n">5</td><td class="n">3</td></tr><tr><td>A2</td><td class="n">6</td><td class="n">4</td></tr><tr><td>A3</td><td class="n">7</td><td class="n">5</td></tr><tr><td>A4</td><td class="n">8</td><td class="n">6</td></tr><tr><td>A5</td><td class="n">9</td><td class="n">7</td></tr>
+</tbody></table></div>
+<h2>Board sizes</h2>
+<p>Each floor uses three sizes of board. Challenges, guardians and crypts always use the large one.</p>
+<div class="scroll"><table><thead><tr><th>Difficulty</th><th>Small</th><th>Medium</th><th>Large</th></tr></thead><tbody><tr><td>Floor 1</td><td>9 × 7, 4 mines</td><td>11 × 7, 8 mines</td><td>11 × 9, 14 mines</td></tr><tr><td>Floor 2</td><td>11 × 9, 14 mines</td><td>13 × 9, 19 mines</td><td>13 × 11, 24 mines</td></tr><tr><td>Floor 3 or A1</td><td>13 × 11, 24 mines</td><td>15 × 11, 30 mines</td><td>15 × 13, 37 mines</td></tr><tr><td>Floor 4 or A2</td><td>15 × 13, 37 mines</td><td>17 × 13, 44 mines</td><td>17 × 15, 54 mines</td></tr><tr><td>Floor 5 or A3</td><td>17 × 15, 54 mines</td><td>19 × 15, 63 mines</td><td>19 × 17, 71 mines</td></tr><tr><td>Floor 6 or A4</td><td>19 × 17, 71 mines</td><td>21 × 17, 82 mines</td><td>21 × 19, 92 mines</td></tr><tr><td>Floor 7 or A5</td><td>21 × 19, 92 mines</td><td>23 × 19, 105 mines</td><td>23 × 21, 116 mines</td></tr></tbody></table></div>
+<p>These are the starting values. Curses and items can change them.</p>
+<p class="sure">Calculated from the formula in the code, not measured in the game.</p>
+</section>
+
+<section class="page" id="rooms">
+<h1>Rooms</h1>
+<div class="scroll"><table><thead><tr><th>Room</th><th>What it is</th></tr></thead><tbody>
+<tr><td><b>Guardian</b></td><td>Beat it to reach the next floor. Beating the one on floor 4 wins the run.</td></tr>
+<tr><td><b>Crypt</b></td><td>Costs gold to enter and rewards a relic. Its traps end the stage with no reward. In the normal world, it also offers the next <a href="#alternate">Ancient sigil</a> part until you have all 3.</td></tr>
+<tr><td><b>Vault</b></td><td>High-value loot. Needs 2 skeleton keys, or 1 with the Key ring.</td></tr>
+<tr><td><b>Challenge</b></td><td>A stage with an extra condition and more gold cells. See <a href="#challenges">challenges</a>.</td></tr>
+<tr><td><b>Shop</b></td><td>Sells items for gold.</td></tr>
+<tr><td><b>Blacksmith</b></td><td>Repairs broken shields for gold.</td></tr>
+<tr><td><b>Bonfire</b></td><td>Choose one: restore your hearts, <a href="#relics">break a relic</a>, or empower your artifact.</td></tr>
+<tr><td><b>Blood pact</b></td><td>The Devil's shop. You pay by cursing your hearts.</td></tr>
+<tr><td><b>Angel's grace</b></td><td>Offers 3 relics, epic or higher. You take 1 for free.</td></tr>
+<tr><td><b>Abandoned forge</b></td><td>Replaces the blacksmith if you <a href="#keepers">kill them</a>. Repairs cost a relic.</td></tr>
+<tr><td><b>Empty room</b></td><td>On A1 to A3. Holds a clue for the <a href="#locked">locked room</a>.</td></tr>
+<tr><td><b>Locked room</b></td><td>Only on A4, after its guardian. Becomes the <a href="#void">void room</a>.</td></tr>
+</tbody></table></div>
+<p>Ordinary stages unlock when you clear one next to them.</p>
+<p>Items that help with crypts: Grave pass and Grave candle make them free. Grave robber's sack lets you pick 1 more reward, so you may be able to take a sigil part and a relic.</p>
+<p class="sure">Read in the code and the game's own text, not tested in the game.</p>
+</section>
+
+<section class="page" id="challenges">
+<h1>Challenges</h1>
+<p class="lead">Finishing the board isn't enough. You also have to meet the challenge's own condition, or you lose all the gold for that stage, normal bonuses included.</p>
+<h2>How to win each one</h2>
+<div class="scroll"><table><thead><tr><th>Challenge</th><th>Condition</th><th>Easy to miss</th></tr></thead><tbody>
+<tr><td>As fast as you can</td><td>Finish under a time limit</td><td>The limit isn't shown beforehand. The timer starts on your first click.</td></tr>
+<tr><td>As few clicks as possible</td><td>Stay under a click limit</td><td>The limit isn't shown beforehand. Placing a flag and removing it each count as a click.</td></tr>
+<tr><td>Don't flag safe cells</td><td>Never place a wrong flag</td><td>It fails as soon as you place one, even if you remove it.</td></tr>
+<tr><td>Don't take any damage</td><td>Lose no hearts</td><td>Healing doesn't undo it. Hits fully blocked by a shield don't count.</td></tr>
+</tbody></table></div>
+<h2>What winning pays</h2>
+<p>There's no separate prize. A challenge board has <b>3 gold cells instead of 1</b>, worth 1 gold each. They fill a pot next to the challenge text, and winning adds that pot to your gold when the summary starts. The summary has no line for it, so it's easy to miss.</p>
+<p>On top of that you get the normal <a href="#gold">bonuses</a>. Winning 2 challenges in one run unlocks "Challenged".</p>
+<h2>Rough limits</h2>
+<div class="scroll"><table><thead><tr><th>Floor</th><th>Same difficulty</th><th class="n">Clicks under</th><th class="n">Seconds under</th></tr></thead><tbody><tr><td>1</td><td>–</td><td class="n">57</td><td class="n">38</td></tr><tr><td>2</td><td>–</td><td class="n">102</td><td class="n">80</td></tr><tr><td>3</td><td>A1</td><td class="n">162</td><td class="n">140</td></tr><tr><td>4</td><td>A2</td><td class="n">237</td><td class="n">228</td></tr><tr><td>5</td><td>A3</td><td class="n">317</td><td class="n">320</td></tr><tr><td>6</td><td>A4</td><td class="n">412</td><td class="n">433</td></tr><tr><td>7</td><td>A5</td><td class="n">510</td><td class="n">560</td></tr></tbody></table></div>
+<p>Your real limits depend on the board, and the summary shows them at the end: "Used fewer than X clicks" and "Completed in under X seconds". The formulas:</p>
+<ul>
+<li><b>Clicks:</b> 2.5 × (3BV + 1), slightly more with curses</li>
+<li><b>Seconds:</b> 1.6 × (3BV × mine percentage ÷ 14 + 2)</li>
+</ul>
+<p>3BV is the minimum number of clicks needed to clear the board without flags.</p>
+<h2>Won, but no gold?</h2>
+<ul>
+<li><b>If your bonuses were ticked, you won.</b> The game ticks none of them on a failed challenge.</li>
+<li><b>Check the numbers:</b> note your gold and the pot just before the last click. Afterwards you should have both, plus the bonuses.</li>
+<li><b>The Debt blessing</b> removes gold cells and bonuses for 5 stages, so a win pays nothing.</li>
+</ul>
+<p class="sure">Conditions read in the code. One is confirmed in play: a hit blocked by a shield still kept the Perfect game bonus on a no-damage challenge. The limits table is an estimate from simulated boards without curses.</p>
+</section>
+
+<section class="page" id="gold">
+<h1>Gold and bonuses</h1>
+<h2>End-of-stage bonuses</h2>
+<div class="scroll"><table><thead><tr><th>Bonus</th><th>Condition</th><th>Gold</th></tr></thead><tbody>
+<tr><td>Efficiency</td><td>Stay under the click limit</td><td>1 to 3</td></tr>
+<tr><td>Fast sweep</td><td>Stay under the time limit</td><td>1 to 3</td></tr>
+<tr><td>Perfect game</td><td>Lose no hearts</td><td>3</td></tr>
+<tr><td>Clean flags</td><td>Never place a wrong flag</td><td>3</td></tr>
+</tbody></table></div>
+<p>That's up to 12 gold per stage before items. Efficiency and Fast sweep pay more the further you are under the limit. The limits use the same formulas as <a href="#challenges">challenges</a>.</p>
+<h2>Gold cells</h2>
+<p>A normal stage has 1 gold cell, while challenges, guardians and crypts have 3. Each is worth 1 gold when revealed. They're only placed on covered numbers, after your first click.</p>
+<h2>Items that raise it</h2>
+<ul>
+<li><b>Bonuses:</b> Abacus, Stopwatch, Pristine gem and Daredevil's charm each add 3 gold to one bonus. Tip jar adds 3 to every bonus on the next stage.</li>
+<li><b>Gold cells:</b> Extra coin, Lucky three, Prospector's pick and Dragon's hoard.</li>
+</ul>
+<p class="sure">Read in the code, not tested in the game.</p>
+</section>
+
+<section class="page" id="relics">
+<h1>Breaking relics</h1>
+<p class="lead">The main way is a bonfire: choose "Break a relic" and pick one. You only get one benefit per bonfire, so you give up the heart restore and the artifact boost.</p>
+<h2>Items that break relics</h2>
+<div class="scroll"><table><thead><tr><th>Consumable</th><th>What you break</th><th>What you get</th></tr></thead><tbody>
+<tr><td><b>Garage sale</b></td><td>1 relic you choose</td><td>20 gold</td></tr>
+<tr><td><b>Renewal orb</b></td><td>1 relic you choose</td><td>Discover a new relic</td></tr>
+<tr><td><b>Echo egg</b></td><td>1 stackable relic you choose</td><td>An Egg holding 2 copies of it</td></tr>
+<tr><td><b>Player madness</b></td><td>All your relics</td><td>GGEZ, but you also lose all shields and all hearts but one</td></tr>
+</tbody></table></div>
+<h2>Abandoned forge</h2>
+<p>This replaces the blacksmith if you <a href="#keepers">kill them</a>. You break a relic of your choice there to repair a shield.</p>
+<h2>Relics that help</h2>
+<ul>
+<li><b>Wrecker's hammer</b> charges your artifact by 2 each time you break a relic.</li>
+<li><b>Kindling</b> makes bonfires stronger, which seems to let you break more than one relic at once. We didn't find the number.</li>
+</ul>
+<h2>Selling relics</h2>
+<p>The files have a "Sell a relic" option, but the shop code never seems to use it.</p>
+<p class="sure">Read in the code and the game's own text, not tested in the game.</p>
+</section>
+
+<section class="page" id="endless">
+<h1>Winning and endless mode</h1>
+<p class="lead">The game records your win the moment you beat the floor 4 guardian, before you choose between the main menu and Endless mode.</p>
+<h2>Leaving an endless run</h2>
+<div class="scroll"><table><thead><tr><th>What you do in endless</th><th>Wins</th><th>Losses</th></tr></thead><tbody>
+<tr><td>Start a new run</td><td>Win stays</td><td>None added</td></tr>
+<tr><td>Die</td><td>Win stays</td><td>1 added to your Steam stats</td></tr>
+</tbody></table></div>
+<p><b>If you don't want to continue, start a new run instead of dying on purpose.</b> Dying also adds 1 more to your runs played, so that single run counts twice.</p>
+<h2>What you keep</h2>
+<ul>
+<li><b>Your trophy.</b> Trophies are simply your number of wins.</li>
+<li><b>Your high score.</b> It updates every time you clear a stage.</li>
+</ul>
+<p>The game warns that a new run will overwrite your current game. That only deletes the endless run.</p>
+<p>Before you leave, note that endless mode is also the only way into the <a href="#alternate">alternate world</a>.</p>
+<p class="sure">Read in the code, not tested in the game. To check it, compare "Wins" on your profile before and after starting the new run.</p>
+</section>
+
+<section class="page" id="guessing">
+<h1>Guessing</h1>
+<p class="lead">Boards aren't guaranteed to be guess-free. The game runs a solver while building each board and moves mines to remove guesses, but some can slip through.</p>
+<ul>
+<li><b>It gives up eventually.</b> It makes up to 50 fixes per pass, or 100 with the Hollow mirror curse, then uses the board as it is.</li>
+<li><b>It assumes more than you can see.</b> The solver starts with every blank area already open. You only have the one you clicked, so you can get stuck until you find another opening.</li>
+<li><b>Your first click can change the board.</b> If mines have to move to make that click safe, the game doesn't check for guesses again.</li>
+</ul>
+<p>The <a href="#void">void room</a> is the exception: it has a 50/50 built in on purpose. A bonus board called "FiftyFifty" looks like a deliberate coin flip too, but we only read part of it.</p>
+<p class="sure">Read in the code, not tested in the game. We didn't check how the Madness sigil curse affects this, or how often normal boards end up needing a guess.</p>
+</section>
+
+<section class="page" id="luck">
+<h1>Luck and the pill</h1>
+<p class="lead">Luck makes higher-rarity items more likely and rarer curses less likely.</p>
+<div class="scroll"><table><thead><tr><th>Item</th><th>Effect on Luck</th></tr></thead><tbody>
+<tr><td>Pill</td><td>+1 or −1, a 50/50 chance, for the rest of the run</td></tr>
+<tr><td>Four-leaf clover</td><td>+10</td></tr>
+</tbody></table></div>
+<p>The pill's description in the game is just "???". One pill is worth a tenth of a clover, up or down, so it evens out to nothing. Don't spend gold on it.</p>
+<p class="sure">Read in the code, not tested in the game.</p>
+</section>
+
+<section class="page" id="classes">
+<h1>Classes</h1>
+<p class="lead">Your class decides the hearts, artifact, trait and relics you start a run with. There are six.</p>
+<div class="scroll"><table><thead><tr><th>Class</th><th>Starts with</th><th>How to unlock</th></tr></thead><tbody>
+<tr><td><a href="#classes/oracle">Oracle</a></td><td>3 hearts</td><td>Available from the start</td></tr>
+<tr><td><a href="#classes/gambler">Gambler</a></td><td>2 hearts</td><td>Reroll items in shops 8 times in one run</td></tr>
+<tr><td><a href="#classes/sentinel">Sentinel</a></td><td>1 blue heart, 3 shields</td><td>Gain 3 shields in one run</td></tr>
+<tr><td><a href="#classes/reaper">Reaper</a></td><td>3 blue hearts</td><td>Hold 9 blue hearts at once</td></tr>
+<tr><td><a href="#classes/veteran">Veteran</a></td><td>1 heart</td><td>Win 5 runs</td></tr>
+<tr><td><a href="#classes/heretic">Heretic</a></td><td>1 heart, 2 cursed hearts</td><td>Break 5 cursed hearts in one run</td></tr>
+</tbody></table></div>
+<section class="cls" id="classes/oracle">
+<h2>Oracle</h2>
+<p>The safest class to learn with: the most normal hearts, free information on every stage, and both starting relics.</p>
+<ul>
+<li><b>Starts with:</b> 3 hearts</li>
+<li><b>Artifact:</b> <a href="#items/Crystal%20ball">Crystal ball</a>, which reveals 15 random cells</li>
+<li><b>Trait:</b> <a href="#items/Foresight">Foresight</a>: every stage starts with 3 safe cells marked</li>
+<li><b>Relics:</b> <a href="#items/Hawk%20eye">Hawk eye</a> and <a href="#items/Insight%20glasses">Insight glasses</a></li>
+</ul>
+</section>
+<section class="cls" id="classes/gambler">
+<h2>Gambler</h2>
+<p>Built around shops. Slots refill after each purchase, so one visit can buy a lot, and <a href="#gold">gold</a> matters more than for other classes.</p>
+<ul>
+<li><b>Starts with:</b> 2 hearts</li>
+<li><b>Artifact:</b> <a href="#items/Devil%27s%20dice">Devil's dice</a>, which throws a die onto a random cell and resolves an area around it</li>
+<li><b>Trait:</b> <a href="#items/Wholesale">Wholesale</a>: shop slots restock after each purchase</li>
+<li><b>Relics:</b> <a href="#items/Hawk%20eye">Hawk eye</a> and <a href="#items/Insight%20glasses">Insight glasses</a></li>
+</ul>
+</section>
+<section class="cls" id="classes/sentinel">
+<h2>Sentinel</h2>
+<p>Your shields are your health. You can't buy repairs, so you rely on clean stages and the Aegis shard to fix them.</p>
+<ul>
+<li><b>Starts with:</b> 1 blue heart, 3 shields</li>
+<li><b>Artifact:</b> <a href="#items/Aegis%20shard">Aegis shard</a>, which repairs 1 shield</li>
+<li><b>Trait:</b> <a href="#items/Steadfast">Steadfast</a>: clearing a stage without taking damage repairs 1 shield, but floors have no blacksmith</li>
+<li><b>Relics:</b> <a href="#items/Hawk%20eye">Hawk eye</a></li>
+</ul>
+</section>
+<section class="cls" id="classes/reaper">
+<h2>Reaper</h2>
+<p>Blue hearts are both your health and your fuel. A lost one is gone for good, but Harvest keeps bringing new ones.</p>
+<ul>
+<li><b>Starts with:</b> 3 blue hearts</li>
+<li><b>Artifact:</b> <a href="#items/Censer">Censer</a>, which uses up 1 blue heart to clear a small area around the selected cell</li>
+<li><b>Trait:</b> <a href="#items/Harvest">Harvest</a>: every 3rd stage cleared grants 1 blue heart</li>
+<li><b>Relics:</b> <a href="#items/Hawk%20eye">Hawk eye</a></li>
+</ul>
+</section>
+<section class="cls" id="classes/veteran">
+<h2>Veteran</h2>
+<p>Play with chords as much as you can. They cost nothing towards the click limits of <a href="#challenges">challenges</a> and the Efficiency bonus, and War banner sets them up by marking mines for you.</p>
+<ul>
+<li><b>Starts with:</b> 1 heart</li>
+<li><b>Artifact:</b> <a href="#items/War%20banner">War banner</a>, which locks 8 mines next to open numbers</li>
+<li><b>Trait:</b> <a href="#items/Tactician">Tactician</a>: chords never count as clicks, but normal clicks count double</li>
+<li><b>Relics:</b> none</li>
+</ul>
+</section>
+<section class="cls" id="classes/heretic">
+<h2>Heretic</h2>
+<p>Harder stages in exchange for more items. Save the Black grimoire for the worst curses. You start without Insight glasses, so you can't see a stage's curses in advance.</p>
+<ul>
+<li><b>Starts with:</b> 1 heart, 2 cursed hearts</li>
+<li><b>Artifact:</b> <a href="#items/Black%20grimoire">Black grimoire</a>, which lifts the curses of the stage selected on the map</li>
+<li><b>Trait:</b> <a href="#items/Blasphemy">Blasphemy</a>: every ordinary stage is cursed, and cursed stages always offer items</li>
+<li><b>Relics:</b> none</li>
+</ul>
+</section>
+<h2>Good to know</h2>
+<ul>
+<li>The <a href="#items/Identity%20theft">Identity theft</a> consumable lets you discover a new trait during a run.</li>
+<li>Winning with all six classes gives the "Jack of All Trades" <a href="#achievements">achievement</a>.</li>
+</ul>
+<p class="sure">Starting items and unlocks come from the game's data and code. The advice on how to play each class is ours, based on those, and not tested in the game.</p>
+</section>
+
+<section class="page" id="items">
+<h1>Items</h1>
+<p>All 218 entries with the game's own descriptions. Prices, rarity and other stats aren't included. Lines marked "Note" are ours.</p>
+<input id="iq" type="search" placeholder="Filter by name or effect" aria-label="Filter items" autocomplete="off">
+<div class="tools" id="types" role="group" aria-label="Item type"></div>
+<p id="count" role="status"></p>
+<table class="items"><thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead><tbody id="rows"><tr><td>Abacus</td><td>Relic</td><td>The Efficiency bonus grants 3 more gold.</td></tr>
+<tr><td>Ancient sigil</td><td>Relic</td><td>Something awaits ahead.<span class="note">Note: Comes in 3 parts from crypts and opens the <a href="#alternate">alternate world</a>.</span></td></tr>
+<tr><td>Artifact voucher</td><td>Relic</td><td>Shops offer 1 artifact.</td></tr>
+<tr><td>Begging bowl</td><td>Relic</td><td>Every stage offers items. Stages no longer pay gold.</td></tr>
+<tr><td>Blast charm</td><td>Relic</td><td>When a mine explodes, safely reveals the cells around the blast.</td></tr>
+<tr><td>Blue key</td><td>Relic</td><td>Items in chests will always be rare or higher.</td></tr>
+<tr><td>Bottomless chest</td><td>Relic</td><td>Chests contain twice as many items.</td></tr>
+<tr><td>Cartographer&#x27;s pin</td><td>Relic</td><td>1 more stage on each floor offers items.</td></tr>
+<tr><td>Chain reaction</td><td>Relic</td><td>Chords spread to every number they reveal.</td></tr>
+<tr><td>Chord nullifier</td><td>Relic</td><td>Chords can be used without counting as a click.</td></tr>
+<tr><td>Counting lens</td><td>Relic</td><td>Displays the number of mines for each column and row.</td></tr>
+<tr><td>Crown of thorns</td><td>Relic</td><td>Cursed hearts never grant curses.</td></tr>
+<tr><td>Cursed idol</td><td>Relic</td><td>Cursed stages always offer items.</td></tr>
+<tr><td>Daredevil&#x27;s charm</td><td>Relic</td><td>The Clean flags bonus grants 3 more gold.</td></tr>
+<tr><td>Defender&#x27;s oath</td><td>Relic</td><td>Grants 1 shield for every 3 stage rewards skipped.</td></tr>
+<tr><td>Discount voucher</td><td>Relic</td><td>Discounts shop items by 10%.</td></tr>
+<tr><td>Divine blessing</td><td>Relic</td><td>Guardian stages have 1 less curse. (can&#x27;t go below 1)</td></tr>
+<tr><td>Double tap</td><td>Relic</td><td>Revealing a 2 doesn&#x27;t count as a click.</td></tr>
+<tr><td>Dragon&#x27;s hoard</td><td>Relic</td><td>Gold cells on cursed stages give 1 more gold.</td></tr>
+<tr><td>Extra coin</td><td>Relic</td><td>Adds 1 gold cell to every stage.</td></tr>
+<tr><td>Feather charm</td><td>Relic</td><td>Mines deal 1 less damage, down to a minimum of 1.</td></tr>
+<tr><td>Flag nullifier</td><td>Relic</td><td>Flags can be used without counting as a click.</td></tr>
+<tr><td>Fortune idol</td><td>Relic</td><td>Gold earned is doubled.</td></tr>
+<tr><td>Four-leaf clover</td><td>Relic</td><td>Increases the odds of finding higher-rarity items.<span class="note">Note: +10 Luck. <a href="#luck">Luck</a></span></td></tr>
+<tr><td>GGEZ</td><td>Relic</td><td>All stages have a difficulty of 1. You can&#x27;t get any hearts anymore.</td></tr>
+<tr><td>Gold tooth</td><td>Relic</td><td>Breaking a golden heart consumes 5 less gold.</td></tr>
+<tr><td>Grave goods</td><td>Relic</td><td>Crypt relics are always rare or higher.</td></tr>
+<tr><td>Grave pass</td><td>Relic</td><td>Crypts are free to enter.</td></tr>
+<tr><td>Grave robber&#x27;s sack</td><td>Relic</td><td>Crypt rewards offer 1 more relic, and you can pick 1 more.</td></tr>
+<tr><td>Green apple</td><td>Relic</td><td>Doubles the amount of red hearts gained.</td></tr>
+<tr><td>Green key</td><td>Relic</td><td>Items in chests will always be uncommon or higher.</td></tr>
+<tr><td>Grid extender</td><td>Relic</td><td>Stage boards have 2 more columns.</td></tr>
+<tr><td>Guardian&#x27;s beacon</td><td>Relic</td><td>The guardian stage is visible from the start of each floor.</td></tr>
+<tr><td>Guiding flames</td><td>Relic</td><td>You can pick 1 more item on stage rewards.</td></tr>
+<tr><td>Haste charm</td><td>Relic</td><td>Removes 10 seconds from the timer at the start of each stage.</td></tr>
+<tr><td>Hawk eye</td><td>Relic</td><td>The first click of every stage always lands on an open area.<span class="note">Note: <a href="#classes/oracle">Oracle</a>, <a href="#classes/gambler">Gambler</a>, <a href="#classes/sentinel">Sentinel</a> and <a href="#classes/reaper">Reaper</a> start with it.</span></td></tr>
+<tr><td>Hermit&#x27;s lantern</td><td>Relic</td><td>Skipping stage rewards restores all empty hearts.</td></tr>
+<tr><td>Holy incense</td><td>Relic</td><td>The first altar offering on each floor also removes 1 curse from every stage of that floor.</td></tr>
+<tr><td>Insight glasses</td><td>Relic</td><td>Reveals the curses of any stage.<span class="note">Note: <a href="#classes/oracle">Oracle</a> and <a href="#classes/gambler">Gambler</a> start with it.</span></td></tr>
+<tr><td>Key ring</td><td>Relic</td><td>Vaults open with a single skeleton key.</td></tr>
+<tr><td>Kindling</td><td>Relic</td><td>Bonfires are stronger.</td></tr>
+<tr><td>Lightning rod</td><td>Relic</td><td>Ordinary stages have 1 less curse. Guardian stages have 1 more curse.</td></tr>
+<tr><td>Loyalty card</td><td>Relic</td><td>Every 4th shop purchase costs 25% less.</td></tr>
+<tr><td>Lucky three</td><td>Relic</td><td>A gold cell on a 3 gives 3 more gold.</td></tr>
+<tr><td>Mana band</td><td>Relic</td><td>Charges your artifact by 1 at the start of each stage.</td></tr>
+<tr><td>Marking chalk</td><td>Relic</td><td>Flagging a number flags the hidden cells around it, if they can only be mines.</td></tr>
+<tr><td>Mine sweeper</td><td>Relic</td><td>Stages contain 1 less mine.</td></tr>
+<tr><td>Nomad&#x27;s pack</td><td>Relic</td><td>Floors have no blacksmith. Shop items cost 20% less.</td></tr>
+<tr><td>Pack mule</td><td>Relic</td><td>Every 4th stage cleared grants an Extra carrot.</td></tr>
+<tr><td>Parrying dagger</td><td>Relic</td><td>When a shield breaks, locks a random mine.</td></tr>
+<tr><td>Powder keg</td><td>Relic</td><td>Every 3rd mine that explodes locks a random mine.</td></tr>
+<tr><td>Prayer beads</td><td>Relic</td><td>Each altar offering charges your artifact by 1.</td></tr>
+<tr><td>Price tag</td><td>Relic</td><td>Shop rerolls always cost 15 gold.</td></tr>
+<tr><td>Prism heart</td><td>Relic</td><td>Doubles the blue hearts, golden hearts and cursed hearts gained.</td></tr>
+<tr><td>Pristine gem</td><td>Relic</td><td>The Perfect game bonus grants 3 more gold.</td></tr>
+<tr><td>Prospector&#x27;s pick</td><td>Relic</td><td>A gold cell opened with a chord gives 2 more gold.</td></tr>
+<tr><td>Pure blessing</td><td>Relic</td><td>Every stage has 1 fewer curse.</td></tr>
+<tr><td>Purple key</td><td>Relic</td><td>Items in chests will always be epic or higher.</td></tr>
+<tr><td>Rabbit&#x27;s foot</td><td>Relic</td><td>Every 3rd cursed heart breaks without granting a curse.</td></tr>
+<tr><td>Rare candy</td><td>Relic</td><td>Discover effects offer 1 more choice.</td></tr>
+<tr><td>Relic magnet</td><td>Relic</td><td>Chests always contain a relic.</td></tr>
+<tr><td>Relic voucher</td><td>Relic</td><td>Shops have 1 more relic.</td></tr>
+<tr><td>Reliquary</td><td>Relic</td><td>Vaults always contain only relics.</td></tr>
+<tr><td>Sacrificial blade</td><td>Relic</td><td>Each altar offering consumes only 1 heart.</td></tr>
+<tr><td>Safe start</td><td>Relic</td><td>Prevents all damage from the first 5 clicks in a stage.</td></tr>
+<tr><td>Scrap seller</td><td>Relic</td><td>Grants 5 gold when a mine explodes.</td></tr>
+<tr><td>Seeker&#x27;s compass</td><td>Relic</td><td>Adds 1 chest indicator to the map.</td></tr>
+<tr><td>Single tap</td><td>Relic</td><td>Revealing a 1 doesn&#x27;t count as a click.</td></tr>
+<tr><td>Skeleton key</td><td>Relic</td><td>Opens vaults.<span class="note">Note: A vault needs 2, or 1 with the Key ring.</span></td></tr>
+<tr><td>Spider&#x27;s web</td><td>Relic</td><td>Gaining a curse charges your artifact by 1.</td></tr>
+<tr><td>Stopwatch</td><td>Relic</td><td>The Fast sweep bonus grants 3 more gold.</td></tr>
+<tr><td>Storm cell</td><td>Relic</td><td>Charges your artifact by 1 upon taking damage.</td></tr>
+<tr><td>Supply voucher</td><td>Relic</td><td>Shops have 1 more consumable.</td></tr>
+<tr><td>Swift hands</td><td>Relic</td><td>Removes 5 clicks at the start of each stage.</td></tr>
+<tr><td>Temporal hourglass</td><td>Relic</td><td>Slows the timer by 10%.</td></tr>
+<tr><td>Tinker&#x27;s oil</td><td>Relic</td><td>Charges your artifact by 1 with each repair at the blacksmith.</td></tr>
+<tr><td>Triple tap</td><td>Relic</td><td>Revealing a 3 doesn&#x27;t count as a click.</td></tr>
+<tr><td>Valor token</td><td>Relic</td><td>Increases stages&#x27; difficulty by 1.</td></tr>
+<tr><td>Vault deed</td><td>Relic</td><td>Every floor has a vault.</td></tr>
+<tr><td>Whetstone</td><td>Relic</td><td>Blacksmith repairs cost 5 less gold.</td></tr>
+<tr><td>White flag</td><td>Relic</td><td>Decreases stages&#x27; difficulty by 1.</td></tr>
+<tr><td>Wrecker&#x27;s hammer</td><td>Relic</td><td>Breaking a relic charges your artifact by 2.<span class="note">Note: See <a href="#relics">breaking relics</a>.</span></td></tr>
+<tr><td>Absolution</td><td>Consumable</td><td>Removes 2 curses you hold of your choice.</td></tr>
+<tr><td>Alchemist&#x27;s case</td><td>Consumable</td><td>Discover a rare consumable.</td></tr>
+<tr><td>Antidote</td><td>Consumable</td><td>Removes 1 poison.</td></tr>
+<tr><td>Blood coins</td><td>Consumable</td><td>Deals 1 damage. Grants 15 gold.</td></tr>
+<tr><td>Coined heart</td><td>Consumable</td><td>Grants 1 golden heart.</td></tr>
+<tr><td>Echo egg</td><td>Consumable</td><td>Breaks a stackable relic of your choice. Grants an Egg that contains 2 copies of it.</td></tr>
+<tr><td>Echo orb</td><td>Consumable</td><td>Duplicates a stackable relic of your choice.</td></tr>
+<tr><td>Elixir</td><td>Consumable</td><td>Grants 1 empty heart.</td></tr>
+<tr><td>Enhanced elixir</td><td>Consumable</td><td>Grants 1 empty heart, then restores 1 empty heart.</td></tr>
+<tr><td>Enhanced potion</td><td>Consumable</td><td>Restores 2 empty hearts.</td></tr>
+<tr><td>Eternal relic</td><td>Consumable</td><td>Discover an uncommon relic.</td></tr>
+<tr><td>Exorcism</td><td>Consumable</td><td>Removes a curse you hold of your choice.</td></tr>
+<tr><td>Gambler&#x27;s oath</td><td>Consumable</td><td>Grants 2 golden hearts and 1 cursed heart.</td></tr>
+<tr><td>Garage sale</td><td>Consumable</td><td>Breaks a relic of your choice. Grants 20 gold.</td></tr>
+<tr><td>Gilding</td><td>Consumable</td><td>Consumes 2 golden hearts. Grants a Fortune idol.</td></tr>
+<tr><td>Gold pouch</td><td>Consumable</td><td>Grants 10 gold.</td></tr>
+<tr><td>Gold vein</td><td>Consumable</td><td>Grants 2 golden hearts.</td></tr>
+<tr><td>Golden hope</td><td>Consumable</td><td>Grants 3 gold for each empty heart.</td></tr>
+<tr><td>Herbalist&#x27;s satchel</td><td>Consumable</td><td>Discover an uncommon consumable.</td></tr>
+<tr><td>Identity theft</td><td>Consumable</td><td>Discover a new trait.</td></tr>
+<tr><td>Knight&#x27;s vow</td><td>Consumable</td><td>Consumes 2 blue hearts. Grants 1 shield.</td></tr>
+<tr><td>Leeches</td><td>Consumable</td><td>Deals 1 damage. Removes all poison.</td></tr>
+<tr><td>Loan</td><td>Consumable</td><td>Grants 50 gold and Debt.</td></tr>
+<tr><td>Magic elixir</td><td>Consumable</td><td>Grants 3 empty hearts, then restores all empty hearts.</td></tr>
+<tr><td>Magic potion</td><td>Consumable</td><td>Restores all empty hearts.</td></tr>
+<tr><td>Mana catalyst</td><td>Consumable</td><td>Adds 1 empty charge to your artifact.</td></tr>
+<tr><td>Mana elixir</td><td>Consumable</td><td>Charges your artifact by 3.</td></tr>
+<tr><td>Mana potion</td><td>Consumable</td><td>Charges your artifact by 2.</td></tr>
+<tr><td>Mana sacrifice</td><td>Consumable</td><td>Consumes all artifact charges. Grants 1 empty heart per lost charge.</td></tr>
+<tr><td>Mana source</td><td>Consumable</td><td>Fully charges your artifact.</td></tr>
+<tr><td>Mana vial</td><td>Consumable</td><td>Charges your artifact by 1.</td></tr>
+<tr><td>Needle</td><td>Consumable</td><td>Consumes 1 red heart. Grants 3 blue hearts.</td></tr>
+<tr><td>Old relic</td><td>Consumable</td><td>Discover a common relic.</td></tr>
+<tr><td>Panacea</td><td>Consumable</td><td>Removes all poison.</td></tr>
+<tr><td>Patched shield</td><td>Consumable</td><td>Grants 1 broken shield.</td></tr>
+<tr><td>Pieces o&#x27; Eight</td><td>Consumable</td><td>Grants 8 gold.</td></tr>
+<tr><td>Pill</td><td>Consumable</td><td>???<span class="note">Note: Randomly +1 or −1 Luck. <a href="#luck">Luck</a></span></td></tr>
+<tr><td>Player madness</td><td>Consumable</td><td>Removes all hearts but one. Removes all shields. Breaks all relics. Grants GGEZ.</td></tr>
+<tr><td>Potion</td><td>Consumable</td><td>Restores 1 empty heart.</td></tr>
+<tr><td>Purifying candle</td><td>Consumable</td><td>Removes 1 cursed heart.</td></tr>
+<tr><td>Purifying rite</td><td>Consumable</td><td>Removes all cursed hearts. Grants 1 empty heart for each one removed.</td></tr>
+<tr><td>Renewal orb</td><td>Consumable</td><td>Breaks a relic of your choice, then discover a new relic.</td></tr>
+<tr><td>Runed relic</td><td>Consumable</td><td>Discover an epic relic.</td></tr>
+<tr><td>Sacred relic</td><td>Consumable</td><td>Discover a rare relic.</td></tr>
+<tr><td>Shield</td><td>Consumable</td><td>Grants 1 shield.</td></tr>
+<tr><td>Shuffle orb</td><td>Consumable</td><td>Replaces each relic with a random relic of the same rarity.</td></tr>
+<tr><td>Shuffle stone</td><td>Consumable</td><td>Replaces a random relic with a random relic of the same rarity.</td></tr>
+<tr><td>Soul</td><td>Consumable</td><td>Grants 1 blue heart.</td></tr>
+<tr><td>Soul bloom</td><td>Consumable</td><td>Destroys all empty hearts. Grants 2 blue hearts for each lost heart.</td></tr>
+<tr><td>Soul cluster</td><td>Consumable</td><td>Grants 3 blue hearts.</td></tr>
+<tr><td>Soul coins</td><td>Consumable</td><td>Consumes all gold. Grants 1 blue heart for every 10 gold lost.</td></tr>
+<tr><td>Tainted coin</td><td>Consumable</td><td>Grants 5 gold and 1 cursed heart.</td></tr>
+<tr><td>Will-o&#x27;-wisp</td><td>Consumable</td><td>Restores empty hearts, consuming 1 blue heart for each one restored.</td></tr>
+<tr><td>Amphora of time</td><td>Blessing</td><td>The timer runs 5 times slower on the next stage.</td></tr>
+<tr><td>Apprentice&#x27;s scroll</td><td>Blessing</td><td>The next stage rewards are uncommon or higher.</td></tr>
+<tr><td>Backorder</td><td>Blessing</td><td>The next shop reroll also restocks bought slots.</td></tr>
+<tr><td>Bottled fairy</td><td>Blessing</td><td>Restores all empty hearts after the next guardian stage.</td></tr>
+<tr><td>Bronze card</td><td>Blessing</td><td>All purchases during the next shop visit cost 10% less.</td></tr>
+<tr><td>Bulwark charm</td><td>Blessing</td><td>Blocks the next damage you take on a stage.</td></tr>
+<tr><td>Cottage</td><td>Blessing</td><td>The next 3 stages have 1 less difficulty.</td></tr>
+<tr><td>Debt</td><td>Blessing</td><td>No gold cells and no bonuses for the next 5 stages.<span class="note">Note: Also makes <a href="#challenges">challenges</a> pay nothing.</span></td></tr>
+<tr><td>Dice shard</td><td>Blessing</td><td>The next shop reroll costs nothing.</td></tr>
+<tr><td>Egg</td><td>Blessing</td><td>Contains 2 copies of a relic. Hatches after 3 stages.</td></tr>
+<tr><td>Extra carrot</td><td>Blessing</td><td>The next stage rewards show 1 more option.</td></tr>
+<tr><td>Extra flags</td><td>Blessing</td><td>Flags don&#x27;t count as clicks on the next stage.</td></tr>
+<tr><td>Ferryman&#x27;s coin</td><td>Blessing</td><td>Restores 1 empty heart upon death, then it breaks.</td></tr>
+<tr><td>Fortune&#x27;s bell</td><td>Blessing</td><td>The next guardian stage has 1 less curse.</td></tr>
+<tr><td>Golden ticket</td><td>Blessing</td><td>The next shop visit offers 1 artifact.</td></tr>
+<tr><td>Grave candle</td><td>Blessing</td><td>The next crypt is free to enter.</td></tr>
+<tr><td>Guiding light</td><td>Blessing</td><td>You can pick 1 more item from the next stage rewards.</td></tr>
+<tr><td>Healing salve</td><td>Blessing</td><td>Restores 1 empty heart at the start of each of the next 3 stages.</td></tr>
+<tr><td>Holy water</td><td>Blessing</td><td>The next stage has 1 less curse.</td></tr>
+<tr><td>Legendary scroll</td><td>Blessing</td><td>Stage rewards always contain legendary items. Breaks when you pick one of them.</td></tr>
+<tr><td>Mana well</td><td>Blessing</td><td>Charges your artifact by 1 at the start of each of the next 3 stages.</td></tr>
+<tr><td>Martyr&#x27;s token</td><td>Blessing</td><td>The next altar offering consumes no hearts.</td></tr>
+<tr><td>Master&#x27;s hammer</td><td>Blessing</td><td>The next shield repair at the blacksmith is free.</td></tr>
+<tr><td>Ocarina</td><td>Blessing</td><td>Chords don&#x27;t count as clicks on the next stage.</td></tr>
+<tr><td>Phoenix feather</td><td>Blessing</td><td>Restores all empty hearts upon death, then it breaks.</td></tr>
+<tr><td>Phoenix tear</td><td>Blessing</td><td>Restores 3 empty hearts upon death, then it breaks.</td></tr>
+<tr><td>Poison</td><td>Blessing</td><td>Deals 1 damage at the start of the next stage.</td></tr>
+<tr><td>Protective umbrella</td><td>Blessing</td><td>The first click of the next stage always lands on an open area.</td></tr>
+<tr><td>Purging stone</td><td>Blessing</td><td>Removes all curses from the next stage.</td></tr>
+<tr><td>Scholar&#x27;s scroll</td><td>Blessing</td><td>The next stage rewards are rare or higher.</td></tr>
+<tr><td>Secret passage</td><td>Blessing</td><td>Normal clicks don&#x27;t count on the next stage.</td></tr>
+<tr><td>Shovel</td><td>Blessing</td><td>The next stage has 2 more rows.</td></tr>
+<tr><td>Silver card</td><td>Blessing</td><td>All purchases during the next shop visit cost 50% less.</td></tr>
+<tr><td>Super star</td><td>Blessing</td><td>Prevents all damage on the next stage until the timer reaches 10 seconds.</td></tr>
+<tr><td>Surveyor&#x27;s map</td><td>Blessing</td><td>The next stage displays the number of mines for each column and row.</td></tr>
+<tr><td>Tent</td><td>Blessing</td><td>The next stage has 1 less difficulty.</td></tr>
+<tr><td>Tip jar</td><td>Blessing</td><td>Each bonus of the next stage grants 3 more gold.</td></tr>
+<tr><td>Tireless anvil</td><td>Blessing</td><td>The next repair at the blacksmith fixes all broken shields.</td></tr>
+<tr><td>Tools of the trade</td><td>Blessing</td><td>The next stage has 3 fewer mines.</td></tr>
+<tr><td>Aegis shard</td><td>Artifact</td><td>Repairs 1 shield.<span class="note">Note: The <a href="#classes/sentinel">Sentinel</a>'s starting artifact.</span></td></tr>
+<tr><td>Alchemy set</td><td>Artifact</td><td>Turns the current item choice into relics.</td></tr>
+<tr><td>Black grimoire</td><td>Artifact</td><td>Lifts the curses of the stage selected on the map.<span class="note">Note: The <a href="#classes/heretic">Heretic</a>'s starting artifact.</span></td></tr>
+<tr><td>Censer</td><td>Artifact</td><td>Consumes 1 blue heart. Clears the area within a radius of 1 around the selected cell.<span class="note">Note: The <a href="#classes/reaper">Reaper</a>'s starting artifact.</span></td></tr>
+<tr><td>Cleansing bell</td><td>Artifact</td><td>Removes a random curse you hold.</td></tr>
+<tr><td>Crystal ball</td><td>Artifact</td><td>Reveals 15 random cells.<span class="note">Note: The <a href="#classes/oracle">Oracle</a>'s starting artifact.</span></td></tr>
+<tr><td>Devil&#x27;s dice</td><td>Artifact</td><td>Throws a die onto a random cell on screen. Resolves an area around it based on the number rolled.<span class="note">Note: The <a href="#classes/gambler">Gambler</a>'s starting artifact.</span></td></tr>
+<tr><td>Drill</td><td>Artifact</td><td>Resolves 3 random columns.</td></tr>
+<tr><td>Echo stone</td><td>Artifact</td><td>Uses the last consumable again. Each one can be repeated once.</td></tr>
+<tr><td>Hand of fate</td><td>Artifact</td><td>Adds 1 option to the current item choice.</td></tr>
+<tr><td>Lucky coin</td><td>Artifact</td><td>Rerolls the current choices into items of a higher rarity.</td></tr>
+<tr><td>Magic staff</td><td>Artifact</td><td>Restores 1 empty heart.</td></tr>
+<tr><td>Metal detector</td><td>Artifact</td><td>Locks 10 random mines.</td></tr>
+<tr><td>Meteor</td><td>Artifact</td><td>Destroys the selected cell.<span class="note">Note: Also works on <a href="#keepers">shopkeepers</a>.</span></td></tr>
+<tr><td>Scythe</td><td>Artifact</td><td>Resolves 3 random rows.</td></tr>
+<tr><td>Smoke bomb</td><td>Artifact</td><td>Leaves the current stage. It counts as done, without gold or rewards.</td></tr>
+<tr><td>Stacked deck</td><td>Artifact</td><td>Rerolls item selections.</td></tr>
+<tr><td>Tuning fork</td><td>Artifact</td><td>Shows the number of mines in the selected cell&#x27;s row and column.</td></tr>
+<tr><td>War banner</td><td>Artifact</td><td>Locks 8 mines next to open numbers.<span class="note">Note: The <a href="#classes/veteran">Veteran</a>'s starting artifact.</span></td></tr>
+<tr><td>Wayfinder</td><td>Artifact</td><td>Opens the rooms next to the stage selected on the map.</td></tr>
+<tr><td>Blinding seal</td><td>Curse</td><td>HUD is hidden.</td></tr>
+<tr><td>Crooked gaze</td><td>Curse</td><td>The board contains 1 extra type of number that counts neighbours differently.</td></tr>
+<tr><td>Darkening veil</td><td>Curse</td><td>Limits your field of vision.</td></tr>
+<tr><td>Decaying ground</td><td>Curse</td><td>The board will be missing 10% of its cells.</td></tr>
+<tr><td>Hoarfrost</td><td>Curse</td><td>Freezes 3 random relics.</td></tr>
+<tr><td>Hollow mirror</td><td>Curse</td><td>Resolve two boards where every action is reflected on the other.<span class="note">Note: The game gets 100 tries instead of 50 to remove <a href="#guessing">guesses</a>.</span></td></tr>
+<tr><td>Leaden veins</td><td>Curse</td><td>The board contains 1 type of heavier mine.</td></tr>
+<tr><td>Madness sigil</td><td>Curse</td><td>Numbers are shuffled.</td></tr>
+<tr><td>Spreading doom</td><td>Curse</td><td>Mines destroy cells over a wider area.</td></tr>
+<tr><td>Tainted soil</td><td>Curse</td><td>The board contains 3 poisoned cells that give poison when clicked.</td></tr>
+<tr><td>Warped ground</td><td>Curse</td><td>The board takes an unusual shape.</td></tr>
+<tr><td>Blasphemy</td><td>Trait</td><td>Every ordinary stage is cursed, and cursed stages always offer items.<span class="note">Note: The <a href="#classes/heretic">Heretic</a>'s trait.</span></td></tr>
+<tr><td>Foresight</td><td>Trait</td><td>Every stage starts with 3 safe cells marked.<span class="note">Note: The <a href="#classes/oracle">Oracle</a>'s trait.</span></td></tr>
+<tr><td>Harvest</td><td>Trait</td><td>Every 3rd stage cleared grants 1 blue heart.<span class="note">Note: The <a href="#classes/reaper">Reaper</a>'s trait.</span></td></tr>
+<tr><td>Steadfast</td><td>Trait</td><td>Clearing a stage without taking damage repairs 1 shield. Floors have no blacksmith.<span class="note">Note: The <a href="#classes/sentinel">Sentinel</a>'s trait.</span></td></tr>
+<tr><td>Tactician</td><td>Trait</td><td>Chords never count as clicks, but normal clicks count double.<span class="note">Note: The <a href="#classes/veteran">Veteran</a>'s trait.</span></td></tr>
+<tr><td>Wholesale</td><td>Trait</td><td>Shop slots restock after each purchase.<span class="note">Note: The <a href="#classes/gambler">Gambler</a>'s trait.</span></td></tr>
+<tr><td>Blue heart</td><td>Other</td><td>Lost permanently upon taking damage.</td></tr>
+<tr><td>Chest</td><td>Other</td><td>Contains random items; hidden and revealed on the map after completing all adjacent stages.</td></tr>
+<tr><td>Cursed heart</td><td>Other</td><td>Grants a curse upon breaking.</td></tr>
+<tr><td>Gold cell</td><td>Other</td><td>A cell that grants gold when revealed.</td></tr>
+<tr><td>Golden heart</td><td>Other</td><td>Consumes 15 gold upon breaking.</td></tr>
+<tr><td>Locked mine</td><td>Other</td><td>Permanently flags the mine and can no longer be clicked. Doesn&#x27;t count towards the flags used for bonuses and effects.</td></tr>
+<tr><td>Shield</td><td>Other</td><td>Stays broken until repaired.</td></tr></tbody></table>
+</section>
+
+<section class="page" id="achievements">
+<h1>Achievements</h1>
+<p>Tick the ones you have. This list doesn't read your real achievements from Steam.</p>
+<p id="achcount" role="status"></p>
+<div class="scroll"><table class="checks"><thead><tr><th>Name</th><th>How to get it</th></tr></thead><tbody><tr><td><label><input type="checkbox" id="ACH_WIN_STANDARD"><b>First Victory</b></label></td><td><label for="ACH_WIN_STANDARD">Win a run.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_WIN_ALL_STANDARD"><b>Jack of All Trades</b></label></td><td><label for="ACH_WIN_ALL_STANDARD">Win a run with every <a href="#classes">class</a>.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_REACH_F2"><b>The Rift</b></label></td><td><label for="ACH_REACH_F2">Reach floor 2.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_REACH_F3"><b>The Mantle</b></label></td><td><label for="ACH_REACH_F3">Reach floor 3.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_REACH_F4"><b>The Core</b></label></td><td><label for="ACH_REACH_F4">Reach floor 4.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_REACH_F5"><b>Ascended</b></label></td><td><label for="ACH_REACH_F5">Reach floor 5 in endless mode.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_REACH_F8"><b>We Need to Go Deeper</b></label></td><td><label for="ACH_REACH_F8">Reach floor 8 in endless mode.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_ALL_BONUSES"><b>Perfect Clear</b></label></td><td><label for="ACH_ALL_BONUSES">Get all 4 bonuses on a single stage.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_GUARDIAN_NO_DAMAGE"><b>Untouchable</b></label></td><td><label for="ACH_GUARDIAN_NO_DAMAGE">Complete a stage with at least 5 curses without taking any damage.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_WIN_NO_DAMAGE"><b>Flawless</b></label></td><td><label for="ACH_WIN_NO_DAMAGE">Complete a run without taking any damage.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_WIN_NO_FLAGS"><b>No Flags</b></label></td><td><label for="ACH_WIN_NO_FLAGS">Complete a run without ever using flags.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_SHOP_BUY_ALL"><b>Big Spender</b></label></td><td><label for="ACH_SHOP_BUY_ALL">Buy 10 items in a single shop visit.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_ALL_CONSUMABLES"><b>Hoarder</b></label></td><td><label for="ACH_ALL_CONSUMABLES">Discover all consumables.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_ALL_RELICS"><b>Collector</b></label></td><td><label for="ACH_ALL_RELICS">Discover all relics.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_LEGENDARY_ITEM"><b>Legendary</b></label></td><td><label for="ACH_LEGENDARY_ITEM">Pick up a legendary item.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_RELICS_10"><b>Loaded</b></label></td><td><label for="ACH_RELICS_10">Have 20 relics at the same time.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_BLOOD_PACT"><b>Blood Pact</b></label></td><td><label for="ACH_BLOOD_PACT">Visit a blood pact.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_CHALLENGE_STAGE"><b>Challenged</b></label></td><td><label for="ACH_CHALLENGE_STAGE">Win 2 challenges in a single run.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_STAGE_ONE_CLICK"><b>One Shot</b></label></td><td><label for="ACH_STAGE_ONE_CLICK">Complete a stage with a single click.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_ALTAR_FULL"><b>Devout</b></label></td><td><label for="ACH_ALTAR_FULL">Make every offering at a single altar.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_VAULT"><b>Safecracker</b></label></td><td><label for="ACH_VAULT">Open a vault.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_UNLOCK_GAMBLER"><b><a href="#classes/gambler">Gambler</a></b></label></td><td><label for="ACH_UNLOCK_GAMBLER">Unlock the <a href="#classes/gambler">Gambler</a>.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_UNLOCK_SENTINEL"><b><a href="#classes/sentinel">Sentinel</a></b></label></td><td><label for="ACH_UNLOCK_SENTINEL">Unlock the <a href="#classes/sentinel">Sentinel</a>.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_UNLOCK_REAPER"><b><a href="#classes/reaper">Reaper</a></b></label></td><td><label for="ACH_UNLOCK_REAPER">Unlock the <a href="#classes/reaper">Reaper</a>.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_UNLOCK_VETERAN"><b><a href="#classes/veteran">Veteran</a></b></label></td><td><label for="ACH_UNLOCK_VETERAN">Unlock the <a href="#classes/veteran">Veteran</a>.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_UNLOCK_HERETIC"><b><a href="#classes/heretic">Heretic</a></b></label></td><td><label for="ACH_UNLOCK_HERETIC">Unlock the <a href="#classes/heretic">Heretic</a>.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_CHEAT_DEATH"><b>Not Today</b></label></td><td><label for="ACH_CHEAT_DEATH">Escape death thanks to an item.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_ALL_CURSES"><b>Accursed</b></label></td><td><label for="ACH_ALL_CURSES">Discover all curses.</label></td></tr>
+<tr><td><label><input type="checkbox" id="ACH_WIN_NO_ITEMS"><b>Traveling Light</b></label></td><td><label for="ACH_WIN_NO_ITEMS">Win a run without taking any item.</label></td></tr></tbody></table></div>
+</section>
+
+<section class="page" id="sources">
+<h1>How sure is this?</h1>
+<p class="lead">Nearly everything here comes from reading the game's files and compiled code. The save data was never used, and nothing in the game folder was changed.</p>
+<div class="scroll"><table><thead><tr><th>Level</th><th>What it covers</th></tr></thead><tbody>
+<tr><td><b>Game's own text</b></td><td>Item and achievement names and descriptions</td></tr>
+<tr><td><b>Read in the code</b></td><td>Most mechanics: rooms, portal, sequence, challenges, bonuses, luck, wins, killing shopkeepers, classes</td></tr>
+<tr><td><b>Estimated</b></td><td>The click and time limits per floor</td></tr>
+<tr><td><b>Confirmed in play</b></td><td>A shield-blocked hit keeps the Perfect game bonus on a no-damage challenge</td></tr>
+</tbody></table></div>
+<p>A game update can change any of this.</p>
+<h2>Still unknown</h2>
+<ul>
+<li>Item prices, rarity and stats</li>
+<li>Whether the locked-room calculator matches a real run</li>
+<li>How often normal boards need a guess</li>
+<li>How many relics a bonfire can break with Kindling</li>
+<li>What the "FiftyFifty" bonus board does in full</li>
+</ul>
+<h2>Files in this folder</h2>
+<div class="scroll"><table><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+<tr><td><code>index.html</code></td><td>This wiki, all pages in one file</td></tr>
+<tr><td><code>css/style.css</code></td><td>Colours and layout</td></tr>
+<tr><td><code>js/main.js</code></td><td>Menu, search, seed calculator and checklist</td></tr>
+<tr><td><a href="images/glyph-numbers.png"><code>images/glyph-numbers.png</code></a></td><td>The number symbols</td></tr>
+<tr><td><a href="data/items.md"><code>data/items.md</code></a> and <a href="data/items.csv"><code>data/items.csv</code></a></td><td>The item list</td></tr>
+<tr><td><code>tools/locked-room.py</code></td><td>The seed calculator for the terminal, run with <code>python3 tools/locked-room.py YOUR_SEED</code></td></tr>
+</tbody></table></div>
+<h2>Digging further</h2>
+<p>Minato is a Unity 6000.3.11f1 game compiled with IL2CPP. UnityPy reads its text and images, and AssetRipper should let you browse them. The logic is in <code>GameAssembly.so</code>, which needs a disassembler. Keep exports outside the game folder, because Steam updates can overwrite files there.</p>
+</section>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
