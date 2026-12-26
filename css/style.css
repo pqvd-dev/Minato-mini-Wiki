@@ -68,6 +68,10 @@ main:has(#items.on){max-width:80rem}
 .items .ic{width:calc(32px + .7rem);padding-right:.7rem}
 .ic img{display:block;max-width:none;margin:-.2rem 0;object-fit:contain;image-rendering:pixelated}
 .ic .big{image-rendering:auto}
+.items .sec th{color:var(--text);font-size:1.2rem;padding-top:1.8rem}
+.items .get{display:block;color:var(--muted);font-size:.92rem;margin-top:.15rem}
+.items .get b{font-weight:600;color:var(--text)}
+.places{max-width:none}
 .items .note{display:block;color:var(--muted);font-size:.92rem;margin-top:.15rem}
 .cls{scroll-margin-top:.5rem}
 .cls:target h2{color:var(--gold)}
@@ -84,10 +88,11 @@ code{background:var(--panel);padding:.1em .35em;border-radius:.2em;overflow-wrap
 }
 @media(max-width:1150px){
  .items,.items tbody{display:block}
- .items thead,.items tr[hidden],.items td:empty:not(.ic){display:none}
+ .items thead,.items tbody[hidden],.items tr[hidden],.items td:empty:not(.ic){display:none}
  .items tr:not([hidden]){display:block;position:relative;border-bottom:1px solid var(--line);padding:.5rem 0 .5rem calc(32px + .7rem);min-height:3.2rem}
  .items td{display:inline;border:0;padding:0 .8rem 0 0}
  .items td:nth-child(2),.items td:nth-child(7){display:block;width:auto;min-width:0;padding:0}
  .items .ic{position:absolute;left:0;top:.7rem;padding:0}
  .items .n::after{content:" gold"}
+ .items .sec:not([hidden]){padding:0;min-height:0}.items .sec th{display:block;border:0;padding-bottom:.3rem}
 }
