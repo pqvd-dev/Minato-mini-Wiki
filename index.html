@@ -151,7 +151,7 @@
 <li><b>Do the three steps in order on the A4 map</b>, repeating each one as many times as its number says.</li>
 <li><b>Stop and wait one second.</b> An extra input cancels it. A wrong one restarts the sequence, and so does leaving and reopening the map.</li>
 </ol>
-<p class="warn"><b>Know what's inside first.</b> Entering the <a href="#void">void room</a> removes your relics, artifact and shields, and saves immediately.</p>
+<p class="warn"><b>Know what's inside first.</b> Entering the <a href="#void">void room</a> removes your relics, blessings, curses, artifact, shields and class trait, and saves immediately.</p>
 <p class="sure">Read in the code, not tested in the game. The calculator uses the same random number generator as the game, but hasn't been checked against a real run.</p>
 </section>
 
@@ -159,7 +159,9 @@
 <h1>Void room</h1>
 <p class="lead">"This is your last stop." One final stage behind the <a href="#locked">locked room on A4</a>. Clearing it is the secret ending.</p>
 <h2>The cost</h2>
-<p>Entering the stage takes all your relics, your artifact and your shields, leaves you with 1 heart, and saves right away. We found nothing that gives your items back.</p>
+<p>Entering the stage takes all your relics, blessings and curses, your artifact, your shields and your class trait. It leaves you with 1 heart and saves right away. We found nothing that gives your items back.</p>
+<h2>You can't die here</h2>
+<p>Mines cost no hearts in this stage, and we found nothing else in it that does. It's on purpose: the game's own message for this stage is "You are safe here". Items that revive you play no part, because they're blessings and you lose those on the way in.</p>
 <h2>The reward</h2>
 <ul>
 <li><b>Secret credits</b> with one extra line.</li>
@@ -167,7 +169,7 @@
 <li><b>A choice</b> between the main menu and endless mode.</li>
 </ul>
 <details><summary>Spoiler: show the extra line</summary><p>"There is no escape."</p></details>
-<p>There's no achievement, item or class for it, and it doesn't count as an extra win. Dying inside is a normal loss.</p>
+<p>There's no achievement, item or class for it, and it doesn't count as an extra win.</p>
 <h2>The planted 50/50</h2>
 <p>One random corner always holds a true guess. Two covered cells (<b>?</b>) are closed off by two mines, and exactly one of them is a mine:</p>
 <div class="board" role="img" aria-label="Corner pattern. Top row: unknown, unknown, mine. Second row: number, number, mine.">
@@ -175,11 +177,11 @@
 <span>n</span><span>n</span><span class="m">M</span><span class="x"></span><span class="x"></span>
 <span class="x"></span><span class="x"></span><span class="x"></span><span class="x"></span><span class="x"></span>
 </div>
-<p>Both numbers touch both unknown cells, so they can't tell you which one is the mine. The pattern can be mirrored or turned. With 1 heart, it's a coin flip unless you can reveal or survive a mine.</p>
-<p><b>Don't start in a corner:</b> the first-click protection doesn't move these mines.</p>
+<p>Both numbers touch both unknown cells, so they can't tell you which one is the mine. The pattern can be mirrored or turned.</p>
+<p><b>Just guess.</b> Hitting the mine costs nothing, and you still clear the stage by revealing every safe cell.</p>
 <h2>Is it worth it?</h2>
 <p>Once, for the ending and the border. Skip it if you want a high score or a deep endless run.</p>
-<p class="sure">Read in the code, not tested in the game.</p>
+<p class="sure">Read in the code. A wrong guess on the 50/50 was also survived in a real run.</p>
 </section>
 
 <section class="page" id="keepers">
