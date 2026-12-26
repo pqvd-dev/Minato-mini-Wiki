@@ -59,8 +59,12 @@ summary{cursor:pointer}
 .board .x{opacity:.7}
 .tools{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0}
 .items{width:100%}
-.items td:nth-child(2){font-weight:600;width:13rem}
-.items td:nth-child(3){color:var(--muted);width:7rem}
+.items td:nth-child(2){font-weight:600;width:12rem}
+.items td:nth-child(3),.items td:nth-child(6){color:var(--muted);white-space:nowrap}
+.items td:nth-child(7){min-width:18rem}
+/* Rarity colours from the game (its epic is #be45a7, lightened here to stay readable) */
+.r1{color:#bbf1a0}.r2{color:#66a8b0}.r3{color:#d062bb}.r4{color:#ffb900}
+main:has(#items.on){max-width:80rem}
 .items .ic{width:calc(32px + .7rem);padding-right:.7rem}
 .ic img{display:block;max-width:none;margin:-.2rem 0;object-fit:contain;image-rendering:pixelated}
 .ic .big{image-rendering:auto}
@@ -77,7 +81,13 @@ code{background:var(--panel);padding:.1em .35em;border-radius:.2em;overflow-wrap
  body{display:block}
  .page{scroll-margin-top:1rem}
  .side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
- .items,.items tbody,.items tr,.items td{display:block;width:auto!important}
- .items thead,.items tr[hidden]{display:none}.items tr:not([hidden]){display:grid;grid-template-columns:32px 1fr;column-gap:.7rem;border-bottom:1px solid var(--line);padding:.5rem 0}
- .items td{border:0;padding:.05rem 0;grid-column:2}.items .ic{grid-column:1;grid-row:1/span 3;padding:.2rem 0 0}
+}
+@media(max-width:1150px){
+ .items,.items tbody{display:block}
+ .items thead,.items tr[hidden],.items td:empty:not(.ic){display:none}
+ .items tr:not([hidden]){display:block;position:relative;border-bottom:1px solid var(--line);padding:.5rem 0 .5rem calc(32px + .7rem);min-height:3.2rem}
+ .items td{display:inline;border:0;padding:0 .8rem 0 0}
+ .items td:nth-child(2),.items td:nth-child(7){display:block;width:auto;min-width:0;padding:0}
+ .items .ic{position:absolute;left:0;top:.7rem;padding:0}
+ .items .n::after{content:" gold"}
 }

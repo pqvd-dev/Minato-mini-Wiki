@@ -1,219 +1,219 @@
-type,id,name,description
-relic,abacus,Abacus,The Efficiency bonus grants 3 more gold.
-relic,ancient_sigil,Ancient sigil,Something awaits ahead.
-relic,artifact_voucher,Artifact voucher,Shops offer 1 artifact.
-relic,begging_bowl,Begging bowl,Every stage offers items. Stages no longer pay gold.
-relic,blast_charm,Blast charm,"When a mine explodes, safely reveals the cells around the blast."
-relic,blue_key,Blue key,Items in chests will always be rare or higher.
-relic,bottomless_chest,Bottomless chest,Chests contain twice as many items.
-relic,cartographers_pin,Cartographer's pin,1 more stage on each floor offers items.
-relic,chain_reaction,Chain reaction,Chords spread to every number they reveal.
-relic,chord_nullifier,Chord nullifier,Chords can be used without counting as a click.
-relic,counting_lens,Counting lens,Displays the number of mines for each column and row.
-relic,crown_of_thorns,Crown of thorns,Cursed hearts never grant curses.
-relic,cursed_idol,Cursed idol,Cursed stages always offer items.
-relic,daredevil_charm,Daredevil's charm,The Clean flags bonus grants 3 more gold.
-relic,defenders_oath,Defender's oath,Grants 1 shield for every 3 stage rewards skipped.
-relic,discount_voucher,Discount voucher,Discounts shop items by 10%.
-relic,divine_blessing,Divine blessing,Guardian stages have 1 less curse. (can't go below 1)
-relic,double_tap,Double tap,Revealing a 2 doesn't count as a click.
-relic,dragons_hoard,Dragon's hoard,Gold cells on cursed stages give 1 more gold.
-relic,extra_coin,Extra coin,Adds 1 gold cell to every stage.
-relic,feather_charm,Feather charm,"Mines deal 1 less damage, down to a minimum of 1."
-relic,flag_nullifier,Flag nullifier,Flags can be used without counting as a click.
-relic,fortune_idol,Fortune idol,Gold earned is doubled.
-relic,four_leaf_clover,Four-leaf clover,Increases the odds of finding higher-rarity items.
-relic,ggez,GGEZ,All stages have a difficulty of 1. You can't get any hearts anymore.
-relic,gold_tooth,Gold tooth,Breaking a golden heart consumes 5 less gold.
-relic,grave_goods,Grave goods,Crypt relics are always rare or higher.
-relic,grave_pass,Grave pass,Crypts are free to enter.
-relic,grave_robbers_sack,Grave robber's sack,"Crypt rewards offer 1 more relic, and you can pick 1 more."
-relic,green_apple,Green apple,Doubles the amount of red hearts gained.
-relic,green_key,Green key,Items in chests will always be uncommon or higher.
-relic,grid_extender,Grid extender,Stage boards have 2 more columns.
-relic,guardians_beacon,Guardian's beacon,The guardian stage is visible from the start of each floor.
-relic,guiding_flames,Guiding flames,You can pick 1 more item on stage rewards.
-relic,haste_charm,Haste charm,Removes 10 seconds from the timer at the start of each stage.
-relic,hawk_eye,Hawk eye,The first click of every stage always lands on an open area.
-relic,hermits_lantern,Hermit's lantern,Skipping stage rewards restores all empty hearts.
-relic,holy_incense,Holy incense,The first altar offering on each floor also removes 1 curse from every stage of that floor.
-relic,insight_glasses,Insight glasses,Reveals the curses of any stage.
-relic,key_ring,Key ring,Vaults open with a single skeleton key.
-relic,kindling,Kindling,Bonfires are stronger.
-relic,lightning_rod,Lightning rod,Ordinary stages have 1 less curse. Guardian stages have 1 more curse.
-relic,loyalty_card,Loyalty card,Every 4th shop purchase costs 25% less.
-relic,lucky_three,Lucky three,A gold cell on a 3 gives 3 more gold.
-relic,mana_band,Mana band,Charges your artifact by 1 at the start of each stage.
-relic,marking_chalk,Marking chalk,"Flagging a number flags the hidden cells around it, if they can only be mines."
-relic,mine_sweeper,Mine sweeper,Stages contain 1 less mine.
-relic,nomads_pack,Nomad's pack,Floors have no blacksmith. Shop items cost 20% less.
-relic,pack_mule,Pack mule,Every 4th stage cleared grants an Extra carrot.
-relic,parrying_dagger,Parrying dagger,"When a shield breaks, locks a random mine."
-relic,powder_keg,Powder keg,Every 3rd mine that explodes locks a random mine.
-relic,prayer_beads,Prayer beads,Each altar offering charges your artifact by 1.
-relic,price_tag,Price tag,Shop rerolls always cost 15 gold.
-relic,prism_heart,Prism heart,"Doubles the blue hearts, golden hearts and cursed hearts gained."
-relic,pristine_gem,Pristine gem,The Perfect game bonus grants 3 more gold.
-relic,prospectors_pick,Prospector's pick,A gold cell opened with a chord gives 2 more gold.
-relic,pure_blessing,Pure blessing,Every stage has 1 fewer curse.
-relic,purple_key,Purple key,Items in chests will always be epic or higher.
-relic,rabbits_foot,Rabbit's foot,Every 3rd cursed heart breaks without granting a curse.
-relic,rare_candy,Rare candy,Discover effects offer 1 more choice.
-relic,relic_magnet,Relic magnet,Chests always contain a relic.
-relic,relic_voucher,Relic voucher,Shops have 1 more relic.
-relic,reliquary,Reliquary,Vaults always contain only relics.
-relic,sacrificial_blade,Sacrificial blade,Each altar offering consumes only 1 heart.
-relic,safe_start,Safe start,Prevents all damage from the first 5 clicks in a stage.
-relic,scrap_seller,Scrap seller,Grants 5 gold when a mine explodes.
-relic,seekers_compass,Seeker's compass,Adds 1 chest indicator to the map.
-relic,single_tap,Single tap,Revealing a 1 doesn't count as a click.
-relic,skeleton_key,Skeleton key,Opens vaults.
-relic,spiders_web,Spider's web,Gaining a curse charges your artifact by 1.
-relic,stopwatch,Stopwatch,The Fast sweep bonus grants 3 more gold.
-relic,storm_cell,Storm cell,Charges your artifact by 1 upon taking damage.
-relic,supply_voucher,Supply voucher,Shops have 1 more consumable.
-relic,swift_hands,Swift hands,Removes 5 clicks at the start of each stage.
-relic,temporal_hourglass,Temporal hourglass,Slows the timer by 10%.
-relic,tinkers_oil,Tinker's oil,Charges your artifact by 1 with each repair at the blacksmith.
-relic,triple_tap,Triple tap,Revealing a 3 doesn't count as a click.
-relic,valor_token,Valor token,Increases stages' difficulty by 1.
-relic,vault_deed,Vault deed,Every floor has a vault.
-relic,whetstone,Whetstone,Blacksmith repairs cost 5 less gold.
-relic,white_flag,White flag,Decreases stages' difficulty by 1.
-relic,wreckers_hammer,Wrecker's hammer,Breaking a relic charges your artifact by 2.
-consumable,absolution,Absolution,Removes 2 curses you hold of your choice.
-consumable,alchemists_case,Alchemist's case,Discover a rare consumable.
-consumable,antidote,Antidote,Removes 1 poison.
-consumable,blood_coins,Blood coins,Deals 1 damage. Grants 15 gold.
-consumable,coined_heart,Coined heart,Grants 1 golden heart.
-consumable,echo_egg,Echo egg,Breaks a stackable relic of your choice. Grants an Egg that contains 2 copies of it.
-consumable,echo_orb,Echo orb,Duplicates a stackable relic of your choice.
-consumable,elixir,Elixir,Grants 1 empty heart.
-consumable,enhanced_elixir,Enhanced elixir,"Grants 1 empty heart, then restores 1 empty heart."
-consumable,enhanced_potion,Enhanced potion,Restores 2 empty hearts.
-consumable,eternal_relic,Eternal relic,Discover an uncommon relic.
-consumable,exorcism,Exorcism,Removes a curse you hold of your choice.
-consumable,gamblers_oath,Gambler's oath,Grants 2 golden hearts and 1 cursed heart.
-consumable,garage_sale,Garage sale,Breaks a relic of your choice. Grants 20 gold.
-consumable,gilding,Gilding,Consumes 2 golden hearts. Grants a Fortune idol.
-consumable,gold_pouch,Gold pouch,Grants 10 gold.
-consumable,gold_vein,Gold vein,Grants 2 golden hearts.
-consumable,golden_hope,Golden hope,Grants 3 gold for each empty heart.
-consumable,herbalists_satchel,Herbalist's satchel,Discover an uncommon consumable.
-consumable,identity_theft,Identity theft,Discover a new trait.
-consumable,knights_vow,Knight's vow,Consumes 2 blue hearts. Grants 1 shield.
-consumable,leeches,Leeches,Deals 1 damage. Removes all poison.
-consumable,loan,Loan,Grants 50 gold and Debt.
-consumable,magic_elixir,Magic elixir,"Grants 3 empty hearts, then restores all empty hearts."
-consumable,magic_potion,Magic potion,Restores all empty hearts.
-consumable,mana_catalyst,Mana catalyst,Adds 1 empty charge to your artifact.
-consumable,mana_elixir,Mana elixir,Charges your artifact by 3.
-consumable,mana_potion,Mana potion,Charges your artifact by 2.
-consumable,mana_sacrifice,Mana sacrifice,Consumes all artifact charges. Grants 1 empty heart per lost charge.
-consumable,mana_source,Mana source,Fully charges your artifact.
-consumable,mana_vial,Mana vial,Charges your artifact by 1.
-consumable,needle,Needle,Consumes 1 red heart. Grants 3 blue hearts.
-consumable,old_relic,Old relic,Discover a common relic.
-consumable,panacea,Panacea,Removes all poison.
-consumable,patched_shield,Patched shield,Grants 1 broken shield.
-consumable,pieces_o_eight,Pieces o' Eight,Grants 8 gold.
-consumable,pill,Pill,???
-consumable,player_madness,Player madness,Removes all hearts but one. Removes all shields. Breaks all relics. Grants GGEZ.
-consumable,potion,Potion,Restores 1 empty heart.
-consumable,purifying_candle,Purifying candle,Removes 1 cursed heart.
-consumable,purifying_rite,Purifying rite,Removes all cursed hearts. Grants 1 empty heart for each one removed.
-consumable,renewal_orb,Renewal orb,"Breaks a relic of your choice, then discover a new relic."
-consumable,runed_relic,Runed relic,Discover an epic relic.
-consumable,sacred_relic,Sacred relic,Discover a rare relic.
-consumable,shield,Shield,Grants 1 shield.
-consumable,shuffle_orb,Shuffle orb,Replaces each relic with a random relic of the same rarity.
-consumable,shuffle_stone,Shuffle stone,Replaces a random relic with a random relic of the same rarity.
-consumable,soul,Soul,Grants 1 blue heart.
-consumable,soul_bloom,Soul bloom,Destroys all empty hearts. Grants 2 blue hearts for each lost heart.
-consumable,soul_cluster,Soul cluster,Grants 3 blue hearts.
-consumable,soul_coins,Soul coins,Consumes all gold. Grants 1 blue heart for every 10 gold lost.
-consumable,tainted_coin,Tainted coin,Grants 5 gold and 1 cursed heart.
-consumable,will_o_wisp,Will-o'-wisp,"Restores empty hearts, consuming 1 blue heart for each one restored."
-blessing,amphora_of_time,Amphora of time,The timer runs 5 times slower on the next stage.
-blessing,apprentices_scroll,Apprentice's scroll,The next stage rewards are uncommon or higher.
-blessing,backorder,Backorder,The next shop reroll also restocks bought slots.
-blessing,bottled_fairy,Bottled fairy,Restores all empty hearts after the next guardian stage.
-blessing,bronze_card,Bronze card,All purchases during the next shop visit cost 10% less.
-blessing,bulwark_charm,Bulwark charm,Blocks the next damage you take on a stage.
-blessing,cottage,Cottage,The next 3 stages have 1 less difficulty.
-blessing,debt,Debt,No gold cells and no bonuses for the next 5 stages.
-blessing,dice_shard,Dice shard,The next shop reroll costs nothing.
-blessing,egg,Egg,Contains 2 copies of a relic. Hatches after 3 stages.
-blessing,extra_carrot,Extra carrot,The next stage rewards show 1 more option.
-blessing,extra_flags,Extra flags,Flags don't count as clicks on the next stage.
-blessing,ferrymans_coin,Ferryman's coin,"Restores 1 empty heart upon death, then it breaks."
-blessing,fortunes_bell,Fortune's bell,The next guardian stage has 1 less curse.
-blessing,golden_ticket,Golden ticket,The next shop visit offers 1 artifact.
-blessing,grave_candle,Grave candle,The next crypt is free to enter.
-blessing,guiding_light,Guiding light,You can pick 1 more item from the next stage rewards.
-blessing,healing_salve,Healing salve,Restores 1 empty heart at the start of each of the next 3 stages.
-blessing,holy_water,Holy water,The next stage has 1 less curse.
-blessing,legendary_scroll,Legendary scroll,Stage rewards always contain legendary items. Breaks when you pick one of them.
-blessing,mana_well,Mana well,Charges your artifact by 1 at the start of each of the next 3 stages.
-blessing,martyrs_token,Martyr's token,The next altar offering consumes no hearts.
-blessing,masters_hammer,Master's hammer,The next shield repair at the blacksmith is free.
-blessing,ocarina,Ocarina,Chords don't count as clicks on the next stage.
-blessing,phoenix_feather,Phoenix feather,"Restores all empty hearts upon death, then it breaks."
-blessing,phoenix_tear,Phoenix tear,"Restores 3 empty hearts upon death, then it breaks."
-blessing,poison,Poison,Deals 1 damage at the start of the next stage.
-blessing,protective_umbrella,Protective umbrella,The first click of the next stage always lands on an open area.
-blessing,purging_stone,Purging stone,Removes all curses from the next stage.
-blessing,scholars_scroll,Scholar's scroll,The next stage rewards are rare or higher.
-blessing,secret_passage,Secret passage,Normal clicks don't count on the next stage.
-blessing,shovel,Shovel,The next stage has 2 more rows.
-blessing,silver_card,Silver card,All purchases during the next shop visit cost 50% less.
-blessing,super_star,Super star,Prevents all damage on the next stage until the timer reaches 10 seconds.
-blessing,surveyors_map,Surveyor's map,The next stage displays the number of mines for each column and row.
-blessing,tent,Tent,The next stage has 1 less difficulty.
-blessing,tip_jar,Tip jar,Each bonus of the next stage grants 3 more gold.
-blessing,tireless_anvil,Tireless anvil,The next repair at the blacksmith fixes all broken shields.
-blessing,tools_of_the_trade,Tools of the trade,The next stage has 3 fewer mines.
-artifact,aegis_shard,Aegis shard,Repairs 1 shield.
-artifact,alchemy_set,Alchemy set,Turns the current item choice into relics.
-artifact,black_grimoire,Black grimoire,Lifts the curses of the stage selected on the map.
-artifact,censer,Censer,Consumes 1 blue heart. Clears the area within a radius of 1 around the selected cell.
-artifact,cleansing_bell,Cleansing bell,Removes a random curse you hold.
-artifact,crystal_ball,Crystal ball,Reveals 15 random cells.
-artifact,devils_dice,Devil's dice,Throws a die onto a random cell on screen. Resolves an area around it based on the number rolled.
-artifact,drill,Drill,Resolves 3 random columns.
-artifact,echo_stone,Echo stone,Uses the last consumable again. Each one can be repeated once.
-artifact,hand_of_fate,Hand of fate,Adds 1 option to the current item choice.
-artifact,lucky_coin,Lucky coin,Rerolls the current choices into items of a higher rarity.
-artifact,magic_staff,Magic staff,Restores 1 empty heart.
-artifact,metal_detector,Metal detector,Locks 10 random mines.
-artifact,meteor,Meteor,Destroys the selected cell.
-artifact,scythe,Scythe,Resolves 3 random rows.
-artifact,smoke_bomb,Smoke bomb,"Leaves the current stage. It counts as done, without gold or rewards."
-artifact,stacked_deck,Stacked deck,Rerolls item selections.
-artifact,tuning_fork,Tuning fork,Shows the number of mines in the selected cell's row and column.
-artifact,war_banner,War banner,Locks 8 mines next to open numbers.
-artifact,wayfinder,Wayfinder,Opens the rooms next to the stage selected on the map.
-curse,blinding_seal,Blinding seal,HUD is hidden.
-curse,crooked_gaze,Crooked gaze,The board contains 1 extra type of number that counts neighbours differently.
-curse,darkening_veil,Darkening veil,Limits your field of vision.
-curse,decaying_ground,Decaying ground,The board will be missing 10% of its cells.
-curse,hoarfrost,Hoarfrost,Freezes 3 random relics.
-curse,hollow_mirror,Hollow mirror,Resolve two boards where every action is reflected on the other.
-curse,leaden_veins,Leaden veins,The board contains 1 type of heavier mine.
-curse,madness_sigil,Madness sigil,Numbers are shuffled.
-curse,spreading_doom,Spreading doom,Mines destroy cells over a wider area.
-curse,tainted_soil,Tainted soil,The board contains 3 poisoned cells that give poison when clicked.
-curse,warped_ground,Warped ground,The board takes an unusual shape.
-trait,blasphemy,Blasphemy,"Every ordinary stage is cursed, and cursed stages always offer items."
-trait,foresight,Foresight,Every stage starts with 3 safe cells marked.
-trait,harvest,Harvest,Every 3rd stage cleared grants 1 blue heart.
-trait,steadfast,Steadfast,Clearing a stage without taking damage repairs 1 shield. Floors have no blacksmith.
-trait,tactician,Tactician,"Chords never count as clicks, but normal clicks count double."
-trait,wholesale,Wholesale,Shop slots restock after each purchase.
-descriptor,blue_heart,Blue heart,Lost permanently upon taking damage.
-descriptor,chest,Chest,Contains random items; hidden and revealed on the map after completing all adjacent stages.
-descriptor,cursed_heart,Cursed heart,Grants a curse upon breaking.
-descriptor,gold_cell,Gold cell,A cell that grants gold when revealed.
-descriptor,golden_heart,Golden heart,Consumes 15 gold upon breaking.
-descriptor,locked_mine,Locked mine,Permanently flags the mine and can no longer be clicked. Doesn't count towards the flags used for bonuses and effects.
-descriptor,shield,Shield,Stays broken until repaired.
+type,id,name,rarity,price,stats,description
+relic,abacus,Abacus,Rare,35,,The Efficiency bonus grants 3 more gold.
+relic,ancient_sigil,Ancient sigil,Rare,35,"Max 3, not in shops",Something awaits ahead.
+relic,artifact_voucher,Artifact voucher,Rare,35,Not in shops,Shops offer 1 artifact.
+relic,begging_bowl,Begging bowl,Rare,35,,Every stage offers items. Stages no longer pay gold.
+relic,blast_charm,Blast charm,Epic,55,,"When a mine explodes, safely reveals the cells around the blast."
+relic,blue_key,Blue key,Rare,35,,Items in chests will always be rare or higher.
+relic,bottomless_chest,Bottomless chest,Rare,35,,Chests contain twice as many items.
+relic,cartographers_pin,Cartographer's pin,Uncommon,20,,1 more stage on each floor offers items.
+relic,chain_reaction,Chain reaction,Rare,35,,Chords spread to every number they reveal.
+relic,chord_nullifier,Chord nullifier,Uncommon,20,,Chords can be used without counting as a click.
+relic,counting_lens,Counting lens,Legendary,80,,Displays the number of mines for each column and row.
+relic,crown_of_thorns,Crown of thorns,Epic,55,,Cursed hearts never grant curses.
+relic,cursed_idol,Cursed idol,Rare,35,,Cursed stages always offer items.
+relic,daredevil_charm,Daredevil's charm,Uncommon,20,,The Clean flags bonus grants 3 more gold.
+relic,defenders_oath,Defender's oath,Epic,55,,Grants 1 shield for every 3 stage rewards skipped.
+relic,discount_voucher,Discount voucher,Rare,35,"Max 5, not in shops",Discounts shop items by 10%.
+relic,divine_blessing,Divine blessing,Rare,35,Stacks,Guardian stages have 1 less curse. (can't go below 1)
+relic,double_tap,Double tap,Uncommon,20,,Revealing a 2 doesn't count as a click.
+relic,dragons_hoard,Dragon's hoard,Uncommon,20,,Gold cells on cursed stages give 1 more gold.
+relic,extra_coin,Extra coin,Uncommon,20,Stacks,Adds 1 gold cell to every stage.
+relic,feather_charm,Feather charm,Uncommon,20,,"Mines deal 1 less damage, down to a minimum of 1."
+relic,flag_nullifier,Flag nullifier,Uncommon,20,,Flags can be used without counting as a click.
+relic,fortune_idol,Fortune idol,Epic,55,,Gold earned is doubled.
+relic,four_leaf_clover,Four-leaf clover,Uncommon,20,Stacks,Increases the odds of finding higher-rarity items.
+relic,ggez,GGEZ,Legendary,80,Not in shops,All stages have a difficulty of 1. You can't get any hearts anymore.
+relic,gold_tooth,Gold tooth,Common,10,,Breaking a golden heart consumes 5 less gold.
+relic,grave_goods,Grave goods,Uncommon,20,,Crypt relics are always rare or higher.
+relic,grave_pass,Grave pass,Uncommon,20,,Crypts are free to enter.
+relic,grave_robbers_sack,Grave robber's sack,Rare,35,,"Crypt rewards offer 1 more relic, and you can pick 1 more."
+relic,green_apple,Green apple,Epic,55,,Doubles the amount of red hearts gained.
+relic,green_key,Green key,Common,10,,Items in chests will always be uncommon or higher.
+relic,grid_extender,Grid extender,Uncommon,20,Stacks,Stage boards have 2 more columns.
+relic,guardians_beacon,Guardian's beacon,Epic,55,,The guardian stage is visible from the start of each floor.
+relic,guiding_flames,Guiding flames,Epic,55,Stacks,You can pick 1 more item on stage rewards.
+relic,haste_charm,Haste charm,Uncommon,20,Stacks,Removes 10 seconds from the timer at the start of each stage.
+relic,hawk_eye,Hawk eye,Uncommon,20,,The first click of every stage always lands on an open area.
+relic,hermits_lantern,Hermit's lantern,Rare,35,,Skipping stage rewards restores all empty hearts.
+relic,holy_incense,Holy incense,Rare,35,,The first altar offering on each floor also removes 1 curse from every stage of that floor.
+relic,insight_glasses,Insight glasses,Uncommon,20,,Reveals the curses of any stage.
+relic,key_ring,Key ring,Rare,35,,Vaults open with a single skeleton key.
+relic,kindling,Kindling,Uncommon,20,,Bonfires are stronger.
+relic,lightning_rod,Lightning rod,Rare,35,,Ordinary stages have 1 less curse. Guardian stages have 1 more curse.
+relic,loyalty_card,Loyalty card,Common,10,Not in shops,Every 4th shop purchase costs 25% less.
+relic,lucky_three,Lucky three,Uncommon,20,,A gold cell on a 3 gives 3 more gold.
+relic,mana_band,Mana band,Rare,35,Stacks,Charges your artifact by 1 at the start of each stage.
+relic,marking_chalk,Marking chalk,Epic,55,,"Flagging a number flags the hidden cells around it, if they can only be mines."
+relic,mine_sweeper,Mine sweeper,Rare,35,Stacks,Stages contain 1 less mine.
+relic,nomads_pack,Nomad's pack,Rare,35,Not in shops,Floors have no blacksmith. Shop items cost 20% less.
+relic,pack_mule,Pack mule,Uncommon,20,,Every 4th stage cleared grants an Extra carrot.
+relic,parrying_dagger,Parrying dagger,Uncommon,20,,"When a shield breaks, locks a random mine."
+relic,powder_keg,Powder keg,Rare,35,,Every 3rd mine that explodes locks a random mine.
+relic,prayer_beads,Prayer beads,Uncommon,20,Max 3,Each altar offering charges your artifact by 1.
+relic,price_tag,Price tag,Uncommon,20,Not in shops,Shop rerolls always cost 15 gold.
+relic,prism_heart,Prism heart,Legendary,80,,"Doubles the blue hearts, golden hearts and cursed hearts gained."
+relic,pristine_gem,Pristine gem,Epic,55,,The Perfect game bonus grants 3 more gold.
+relic,prospectors_pick,Prospector's pick,Uncommon,20,,A gold cell opened with a chord gives 2 more gold.
+relic,pure_blessing,Pure blessing,Legendary,80,,Every stage has 1 fewer curse.
+relic,purple_key,Purple key,Epic,55,,Items in chests will always be epic or higher.
+relic,rabbits_foot,Rabbit's foot,Rare,35,,Every 3rd cursed heart breaks without granting a curse.
+relic,rare_candy,Rare candy,Legendary,80,Stacks,Discover effects offer 1 more choice.
+relic,relic_magnet,Relic magnet,Rare,35,,Chests always contain a relic.
+relic,relic_voucher,Relic voucher,Rare,35,"Max 2, not in shops",Shops have 1 more relic.
+relic,reliquary,Reliquary,Epic,55,,Vaults always contain only relics.
+relic,sacrificial_blade,Sacrificial blade,Rare,35,,Each altar offering consumes only 1 heart.
+relic,safe_start,Safe start,Epic,55,,Prevents all damage from the first 5 clicks in a stage.
+relic,scrap_seller,Scrap seller,Uncommon,20,Stacks,Grants 5 gold when a mine explodes.
+relic,seekers_compass,Seeker's compass,Common,10,Max 2,Adds 1 chest indicator to the map.
+relic,single_tap,Single tap,Rare,35,,Revealing a 1 doesn't count as a click.
+relic,skeleton_key,Skeleton key,Uncommon,20,Stacks,Opens vaults.
+relic,spiders_web,Spider's web,Common,10,,Gaining a curse charges your artifact by 1.
+relic,stopwatch,Stopwatch,Rare,35,,The Fast sweep bonus grants 3 more gold.
+relic,storm_cell,Storm cell,Uncommon,20,Stacks,Charges your artifact by 1 upon taking damage.
+relic,supply_voucher,Supply voucher,Rare,35,"Max 2, not in shops",Shops have 1 more consumable.
+relic,swift_hands,Swift hands,Uncommon,20,Stacks,Removes 5 clicks at the start of each stage.
+relic,temporal_hourglass,Temporal hourglass,Common,10,Stacks,Slows the timer by 10%.
+relic,tinkers_oil,Tinker's oil,Common,10,,Charges your artifact by 1 with each repair at the blacksmith.
+relic,triple_tap,Triple tap,Common,10,,Revealing a 3 doesn't count as a click.
+relic,valor_token,Valor token,,,,Increases stages' difficulty by 1.
+relic,vault_deed,Vault deed,Rare,35,,Every floor has a vault.
+relic,whetstone,Whetstone,Common,10,,Blacksmith repairs cost 5 less gold.
+relic,white_flag,White flag,Epic,55,Stacks,Decreases stages' difficulty by 1.
+relic,wreckers_hammer,Wrecker's hammer,Common,10,,Breaking a relic charges your artifact by 2.
+consumable,absolution,Absolution,Rare,25,,Removes 2 curses you hold of your choice.
+consumable,alchemists_case,Alchemist's case,Rare,25,,Discover a rare consumable.
+consumable,antidote,Antidote,Common,5,,Removes 1 poison.
+consumable,blood_coins,Blood coins,Uncommon,15,Not in shops,Deals 1 damage. Grants 15 gold.
+consumable,coined_heart,Coined heart,Uncommon,15,,Grants 1 golden heart.
+consumable,echo_egg,Echo egg,Rare,25,,Breaks a stackable relic of your choice. Grants an Egg that contains 2 copies of it.
+consumable,echo_orb,Echo orb,Epic,40,,Duplicates a stackable relic of your choice.
+consumable,elixir,Elixir,Rare,25,,Grants 1 empty heart.
+consumable,enhanced_elixir,Enhanced elixir,Epic,40,,"Grants 1 empty heart, then restores 1 empty heart."
+consumable,enhanced_potion,Enhanced potion,Uncommon,15,,Restores 2 empty hearts.
+consumable,eternal_relic,Eternal relic,Rare,25,,Discover an uncommon relic.
+consumable,exorcism,Exorcism,Uncommon,15,,Removes a curse you hold of your choice.
+consumable,gamblers_oath,Gambler's oath,Epic,40,,Grants 2 golden hearts and 1 cursed heart.
+consumable,garage_sale,Garage sale,Uncommon,15,Not in shops,Breaks a relic of your choice. Grants 20 gold.
+consumable,gilding,Gilding,Rare,25,,Consumes 2 golden hearts. Grants a Fortune idol.
+consumable,gold_pouch,Gold pouch,Uncommon,15,Not in shops,Grants 10 gold.
+consumable,gold_vein,Gold vein,Rare,25,,Grants 2 golden hearts.
+consumable,golden_hope,Golden hope,Uncommon,15,Not in shops,Grants 3 gold for each empty heart.
+consumable,herbalists_satchel,Herbalist's satchel,Uncommon,15,,Discover an uncommon consumable.
+consumable,identity_theft,Identity theft,Epic,40,,Discover a new trait.
+consumable,knights_vow,Knight's vow,Uncommon,15,,Consumes 2 blue hearts. Grants 1 shield.
+consumable,leeches,Leeches,Common,5,,Deals 1 damage. Removes all poison.
+consumable,loan,Loan,Rare,25,Not in shops,Grants 50 gold and Debt.
+consumable,magic_elixir,Magic elixir,Legendary,60,,"Grants 3 empty hearts, then restores all empty hearts."
+consumable,magic_potion,Magic potion,Epic,40,,Restores all empty hearts.
+consumable,mana_catalyst,Mana catalyst,Epic,40,,Adds 1 empty charge to your artifact.
+consumable,mana_elixir,Mana elixir,Rare,25,,Charges your artifact by 3.
+consumable,mana_potion,Mana potion,Uncommon,15,,Charges your artifact by 2.
+consumable,mana_sacrifice,Mana sacrifice,Epic,40,,Consumes all artifact charges. Grants 1 empty heart per lost charge.
+consumable,mana_source,Mana source,Epic,40,,Fully charges your artifact.
+consumable,mana_vial,Mana vial,Common,5,,Charges your artifact by 1.
+consumable,needle,Needle,Rare,25,,Consumes 1 red heart. Grants 3 blue hearts.
+consumable,old_relic,Old relic,Uncommon,15,,Discover a common relic.
+consumable,panacea,Panacea,Rare,25,,Removes all poison.
+consumable,patched_shield,Patched shield,Uncommon,15,,Grants 1 broken shield.
+consumable,pieces_o_eight,Pieces o' Eight,Common,5,Not in shops,Grants 8 gold.
+consumable,pill,Pill,Common,5,,???
+consumable,player_madness,Player madness,Legendary,60,,Removes all hearts but one. Removes all shields. Breaks all relics. Grants GGEZ.
+consumable,potion,Potion,Common,5,,Restores 1 empty heart.
+consumable,purifying_candle,Purifying candle,Common,5,,Removes 1 cursed heart.
+consumable,purifying_rite,Purifying rite,Rare,25,,Removes all cursed hearts. Grants 1 empty heart for each one removed.
+consumable,renewal_orb,Renewal orb,Rare,25,,"Breaks a relic of your choice, then discover a new relic."
+consumable,runed_relic,Runed relic,Legendary,60,,Discover an epic relic.
+consumable,sacred_relic,Sacred relic,Epic,40,,Discover a rare relic.
+consumable,shield,Shield,Rare,25,,Grants 1 shield.
+consumable,shuffle_orb,Shuffle orb,Rare,25,,Replaces each relic with a random relic of the same rarity.
+consumable,shuffle_stone,Shuffle stone,Uncommon,15,,Replaces a random relic with a random relic of the same rarity.
+consumable,soul,Soul,Uncommon,15,,Grants 1 blue heart.
+consumable,soul_bloom,Soul bloom,Rare,25,,Destroys all empty hearts. Grants 2 blue hearts for each lost heart.
+consumable,soul_cluster,Soul cluster,Epic,40,,Grants 3 blue hearts.
+consumable,soul_coins,Soul coins,Legendary,60,,Consumes all gold. Grants 1 blue heart for every 10 gold lost.
+consumable,tainted_coin,Tainted coin,Uncommon,15,Not in shops,Grants 5 gold and 1 cursed heart.
+consumable,will_o_wisp,Will-o'-wisp,Uncommon,15,,"Restores empty hearts, consuming 1 blue heart for each one restored."
+blessing,amphora_of_time,Amphora of time,Common,5,,The timer runs 5 times slower on the next stage.
+blessing,apprentices_scroll,Apprentice's scroll,Uncommon,15,,The next stage rewards are uncommon or higher.
+blessing,backorder,Backorder,Uncommon,15,Not in shops,The next shop reroll also restocks bought slots.
+blessing,bottled_fairy,Bottled fairy,Rare,25,,Restores all empty hearts after the next guardian stage.
+blessing,bronze_card,Bronze card,Uncommon,15,Not in shops,All purchases during the next shop visit cost 10% less.
+blessing,bulwark_charm,Bulwark charm,Rare,25,,Blocks the next damage you take on a stage.
+blessing,cottage,Cottage,Epic,40,,The next 3 stages have 1 less difficulty.
+blessing,debt,Debt,Common,5,Not in shops,No gold cells and no bonuses for the next 5 stages.
+blessing,dice_shard,Dice shard,Common,5,Not in shops,The next shop reroll costs nothing.
+blessing,egg,Egg,Common,5,Not in shops,Contains 2 copies of a relic. Hatches after 3 stages.
+blessing,extra_carrot,Extra carrot,Uncommon,15,,The next stage rewards show 1 more option.
+blessing,extra_flags,Extra flags,Common,5,,Flags don't count as clicks on the next stage.
+blessing,ferrymans_coin,Ferryman's coin,Common,5,,"Restores 1 empty heart upon death, then it breaks."
+blessing,fortunes_bell,Fortune's bell,Rare,25,,The next guardian stage has 1 less curse.
+blessing,golden_ticket,Golden ticket,Rare,25,Not in shops,The next shop visit offers 1 artifact.
+blessing,grave_candle,Grave candle,Uncommon,15,,The next crypt is free to enter.
+blessing,guiding_light,Guiding light,Rare,25,,You can pick 1 more item from the next stage rewards.
+blessing,healing_salve,Healing salve,Uncommon,15,,Restores 1 empty heart at the start of each of the next 3 stages.
+blessing,holy_water,Holy water,Uncommon,15,,The next stage has 1 less curse.
+blessing,legendary_scroll,Legendary scroll,Legendary,60,,Stage rewards always contain legendary items. Breaks when you pick one of them.
+blessing,mana_well,Mana well,Uncommon,15,,Charges your artifact by 1 at the start of each of the next 3 stages.
+blessing,martyrs_token,Martyr's token,Rare,25,,The next altar offering consumes no hearts.
+blessing,masters_hammer,Master's hammer,Common,5,,The next shield repair at the blacksmith is free.
+blessing,ocarina,Ocarina,Common,5,,Chords don't count as clicks on the next stage.
+blessing,phoenix_feather,Phoenix feather,Legendary,60,,"Restores all empty hearts upon death, then it breaks."
+blessing,phoenix_tear,Phoenix tear,Rare,25,,"Restores 3 empty hearts upon death, then it breaks."
+blessing,poison,Poison,Common,5,Not in shops,Deals 1 damage at the start of the next stage.
+blessing,protective_umbrella,Protective umbrella,Common,5,,The first click of the next stage always lands on an open area.
+blessing,purging_stone,Purging stone,Epic,40,,Removes all curses from the next stage.
+blessing,scholars_scroll,Scholar's scroll,Rare,25,,The next stage rewards are rare or higher.
+blessing,secret_passage,Secret passage,Uncommon,15,,Normal clicks don't count on the next stage.
+blessing,shovel,Shovel,Uncommon,15,,The next stage has 2 more rows.
+blessing,silver_card,Silver card,Rare,25,Not in shops,All purchases during the next shop visit cost 50% less.
+blessing,super_star,Super star,Rare,25,,Prevents all damage on the next stage until the timer reaches 10 seconds.
+blessing,surveyors_map,Surveyor's map,Epic,40,,The next stage displays the number of mines for each column and row.
+blessing,tent,Tent,Rare,25,,The next stage has 1 less difficulty.
+blessing,tip_jar,Tip jar,Common,5,,Each bonus of the next stage grants 3 more gold.
+blessing,tireless_anvil,Tireless anvil,Uncommon,15,,The next repair at the blacksmith fixes all broken shields.
+blessing,tools_of_the_trade,Tools of the trade,Uncommon,15,,The next stage has 3 fewer mines.
+artifact,aegis_shard,Aegis shard,Common,20,1 charge,Repairs 1 shield.
+artifact,alchemy_set,Alchemy set,Uncommon,40,1 charge,Turns the current item choice into relics.
+artifact,black_grimoire,Black grimoire,Common,20,1 charge,Lifts the curses of the stage selected on the map.
+artifact,censer,Censer,Common,20,3 charges,Consumes 1 blue heart. Clears the area within a radius of 1 around the selected cell.
+artifact,cleansing_bell,Cleansing bell,Rare,60,2 charges,Removes a random curse you hold.
+artifact,crystal_ball,Crystal ball,Common,20,3 charges,Reveals 15 random cells.
+artifact,devils_dice,Devil's dice,Common,20,4 charges,Throws a die onto a random cell on screen. Resolves an area around it based on the number rolled.
+artifact,drill,Drill,Uncommon,40,3 charges,Resolves 3 random columns.
+artifact,echo_stone,Echo stone,Rare,60,2 charges,Uses the last consumable again. Each one can be repeated once.
+artifact,hand_of_fate,Hand of fate,Uncommon,40,4 charges,Adds 1 option to the current item choice.
+artifact,lucky_coin,Lucky coin,Uncommon,40,1 charge,Rerolls the current choices into items of a higher rarity.
+artifact,magic_staff,Magic staff,Uncommon,40,4 charges,Restores 1 empty heart.
+artifact,metal_detector,Metal detector,Uncommon,40,3 charges,Locks 10 random mines.
+artifact,meteor,Meteor,Uncommon,40,2 charges,Destroys the selected cell.
+artifact,scythe,Scythe,Uncommon,40,3 charges,Resolves 3 random rows.
+artifact,smoke_bomb,Smoke bomb,Rare,60,1 charge,"Leaves the current stage. It counts as done, without gold or rewards."
+artifact,stacked_deck,Stacked deck,Common,20,4 charges,Rerolls item selections.
+artifact,tuning_fork,Tuning fork,Common,20,3 charges,Shows the number of mines in the selected cell's row and column.
+artifact,war_banner,War banner,Common,20,2 charges,Locks 8 mines next to open numbers.
+artifact,wayfinder,Wayfinder,Common,20,2 charges,Opens the rooms next to the stage selected on the map.
+curse,blinding_seal,Blinding seal,Uncommon,,,HUD is hidden.
+curse,crooked_gaze,Crooked gaze,Rare,,,The board contains 1 extra type of number that counts neighbours differently.
+curse,darkening_veil,Darkening veil,Rare,,,Limits your field of vision.
+curse,decaying_ground,Decaying ground,Common,,,The board will be missing 10% of its cells.
+curse,hoarfrost,Hoarfrost,Uncommon,,,Freezes 3 random relics.
+curse,hollow_mirror,Hollow mirror,Epic,,,Resolve two boards where every action is reflected on the other.
+curse,leaden_veins,Leaden veins,Rare,,,The board contains 1 type of heavier mine.
+curse,madness_sigil,Madness sigil,Epic,,,Numbers are shuffled.
+curse,spreading_doom,Spreading doom,Common,,,Mines destroy cells over a wider area.
+curse,tainted_soil,Tainted soil,Common,,,The board contains 3 poisoned cells that give poison when clicked.
+curse,warped_ground,Warped ground,Uncommon,,,The board takes an unusual shape.
+trait,blasphemy,Blasphemy,,,,"Every ordinary stage is cursed, and cursed stages always offer items."
+trait,foresight,Foresight,,,,Every stage starts with 3 safe cells marked.
+trait,harvest,Harvest,,,,Every 3rd stage cleared grants 1 blue heart.
+trait,steadfast,Steadfast,,,,Clearing a stage without taking damage repairs 1 shield. Floors have no blacksmith.
+trait,tactician,Tactician,,,,"Chords never count as clicks, but normal clicks count double."
+trait,wholesale,Wholesale,,,,Shop slots restock after each purchase.
+descriptor,blue_heart,Blue heart,,,,Lost permanently upon taking damage.
+descriptor,chest,Chest,,,,Contains random items; hidden and revealed on the map after completing all adjacent stages.
+descriptor,cursed_heart,Cursed heart,,,,Grants a curse upon breaking.
+descriptor,gold_cell,Gold cell,,,,A cell that grants gold when revealed.
+descriptor,golden_heart,Golden heart,,,,Consumes 15 gold upon breaking.
+descriptor,locked_mine,Locked mine,,,,Permanently flags the mine and can no longer be clicked. Doesn't count towards the flags used for bonuses and effects.
+descriptor,shield,Shield,,,,Stays broken until repaired.
