@@ -2,6 +2,14 @@
 "use strict";
 var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
 document.documentElement.classList.add("js");
+
+/* Light and dark mode: follows the system until the toggle is used. index.html applies the saved choice before the page is drawn */
+var root=document.documentElement,sys=matchMedia("(prefers-color-scheme:dark)"),tb=$("#theme");
+function isDark(){return root.dataset.theme?root.dataset.theme==="dark":sys.matches}
+function themeButton(){var d=isDark(),l="Switch to "+(d?"light":"dark")+" mode";tb.classList.toggle("dark",d);tb.setAttribute("aria-label",l);tb.title=l}
+tb.addEventListener("click",function(){var t=isDark()?"light":"dark";root.dataset.theme=t;themeButton();try{localStorage.setItem("minato-wiki-theme",t)}catch(e){}});
+sys.addEventListener("change",themeButton);themeButton();tb.hidden=false;
+
 function glyph(n){var e=document.createElement("span");e.className="g";e.setAttribute("role","img");e.setAttribute("aria-label","Symbol for "+n);e.style.backgroundPosition=(-(25+150*(n-1))*.4)+"px -10px";return e}
 for(var n=1;n<10;n++){var li=document.createElement("li");li.appendChild(glyph(n));li.appendChild(document.createTextNode(n));$("#glyphs").appendChild(li)}
 

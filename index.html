@@ -5,11 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minato mini wiki</title>
 <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
-<link rel="stylesheet" href="css/style.css?v=2abe758d">
+<script>try{var t=localStorage.getItem("minato-wiki-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css?v=a1e6ceb9">
 </head>
 <body>
 <div class="side">
+ <div class="top">
  <a class="brand" href="#home"><span class="g" style="background-position:-430px -10px"></span>Minato mini wiki</a>
+ <button id="theme" class="theme" type="button" hidden><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true"><path class="sun" d="M6 5h4v1h1v4h-1v1h-4v-1h-1v-4h1zM7 1h2v2h-2zM7 13h2v2h-2zM1 7h2v2h-2zM13 7h2v2h-2zM3 3h1v1h-1zM12 3h1v1h-1zM3 12h1v1h-1zM12 12h1v1h-1z"/><path class="moon" d="M5 2h3v1h-3zM4 3h3v1h-3zM3 4h3v1h-3zM3 5h3v1h-3zM2 6h4v1h-4zM2 7h4v1h-4zM2 8h5v1h-5zM2 9h6v1h-6zM13 9h1v1h-1zM3 10h11v1h-11zM3 11h10v1h-10zM4 12h8v1h-8zM6 13h4v1h-4z"/></svg></button>
+ </div>
  <input id="q" type="search" placeholder="Search pages and items" aria-label="Search pages and items" autocomplete="off">
  <ul id="hits" hidden></ul>
  <nav aria-label="Wiki pages">
@@ -741,7 +745,7 @@
 <div class="scroll"><table><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
 <tr><td><code>index.html</code></td><td>This wiki, all pages in one file</td></tr>
 <tr><td><code>css/style.css</code></td><td>Colours and layout</td></tr>
-<tr><td><code>js/main.js</code></td><td>Menu, search, seed calculator and checklist</td></tr>
+<tr><td><code>js/main.js</code></td><td>Menu, search, light and dark mode, seed calculator and checklist</td></tr>
 <tr><td><a href="images/glyph-numbers.png"><code>images/glyph-numbers.png</code></a></td><td>The number symbols</td></tr>
 <tr><td><a href="images/favicon.svg"><code>images/favicon.svg</code></a></td><td>The icon in the browser tab</td></tr>
 <tr><td><code>images/items/</code></td><td>The item icons, in one folder per author. See the <a href="#credits">credits</a>.</td></tr>
@@ -768,6 +772,6 @@
 <p>The authors and licences come from the game's own <code>THIRD-PARTY-NOTICES.txt</code>.</p>
 </section>
 </main>
-<script src="js/main.js?v=7831acb1"></script>
+<script src="js/main.js?v=f53e6236"></script>
 </body>
 </html>

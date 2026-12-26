@@ -1,6 +1,9 @@
-:root{color-scheme:dark;--bg:#18181f;--panel:#20202a;--line:#363643;--text:#eae8e1;--muted:#aaa8b6;--gold:#ffd36b;--warn:#ff9d7a}
+/* light-dark() follows the system theme, unless the toggle has set data-theme */
+:root{color-scheme:light dark;--bg:light-dark(#faf8f3,#18181f);--panel:light-dark(#efece3,#20202a);--line:light-dark(#d6d2c6,#363643);--text:light-dark(#24232c,#eae8e1);--muted:light-dark(#5f5c6b,#aaa8b6);--gold:light-dark(#855600,#ffd36b);--on-gold:light-dark(#fff,#18181f);--warn:light-dark(#a8401a,#ff9d7a);--mine:light-dark(#f0c2ba,#5b2c2c);--tile:#18181f}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,"Noto Sans",sans-serif;display:grid;grid-template-columns:15.5rem minmax(0,1fr);min-height:100vh}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,"Noto Sans",sans-serif;display:grid;grid-template-columns:17rem minmax(0,1fr);min-height:100vh}
 a{color:var(--gold);text-underline-offset:.2em}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 h1,h2,h3{line-height:1.25;text-wrap:balance}
@@ -9,7 +12,10 @@ h2{font-size:1.2rem;margin:2.2rem 0 .5rem}
 p,ul,ol{margin:.6rem 0;max-width:68ch}
 li{margin:.3rem 0}
 .side{border-right:1px solid var(--line);padding:1.25rem 1rem;position:sticky;top:0;height:100vh;overflow-y:auto;scrollbar-color:var(--line) var(--bg);scrollbar-width:thin}
-.brand{display:flex;align-items:center;gap:.5rem;color:var(--text);text-decoration:none;font-weight:700;font-size:1.1rem;margin-bottom:1rem}
+.brand{display:flex;align-items:center;gap:.5rem;color:var(--text);text-decoration:none;font-weight:700;font-size:1.05rem}
+.top{display:flex;align-items:center;justify-content:space-between;gap:.35rem;margin-bottom:1rem}
+.theme{flex:none;padding:.4rem;line-height:0}
+.theme .sun,.theme.dark .moon{display:none}.theme.dark .sun{display:inline}
 .side nav{margin-top:.75rem}
 .side nav a{display:block;padding:.35rem .6rem;border-radius:.3rem;color:var(--muted);text-decoration:none}
 .side nav a:hover{color:var(--text);background:var(--panel)}
@@ -23,7 +29,7 @@ input{font:inherit;color:var(--text);background:var(--panel);border:1px solid va
 input::placeholder{color:var(--muted)}
 button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:.3rem;padding:.4rem .75rem;cursor:pointer}
 button:hover{border-color:var(--gold)}
-button[aria-pressed=true]{background:var(--gold);color:#18181f;border-color:var(--gold)}
+button[aria-pressed=true]{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}
 #hits{list-style:none;padding:0;margin:.5rem 0 1rem}
 #hits li{margin:0}
 #hits a{display:block;padding:.4rem .6rem;text-decoration:none;border-bottom:1px solid var(--line);line-height:1.35}
@@ -42,7 +48,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .warn b{color:var(--warn)}
 details{border:1px solid var(--line);border-radius:.3rem;padding:.5rem .9rem;max-width:68ch;margin:.8rem 0}
 summary{cursor:pointer}
-.g{display:inline-block;width:40px;height:40px;background:url(../images/glyph-numbers.png) 0 0/540px auto no-repeat;image-rendering:pixelated;vertical-align:middle;flex:none}
+.g{display:inline-block;width:40px;height:40px;background:url(../images/glyph-numbers.png) 0 0/540px auto no-repeat;image-rendering:pixelated;vertical-align:middle;flex:none;border-radius:.2rem}
 .glyphs{max-width:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
 .glyphs li{display:grid;justify-items:center;width:4rem;padding:.4rem 0;margin:0;background:var(--panel);border-radius:.3rem;font-weight:700}
 .calc{background:var(--panel);border-radius:.4rem;padding:1rem;max-width:34rem;margin:1rem 0}
@@ -54,19 +60,20 @@ summary{cursor:pointer}
 .calc small{color:var(--muted);display:block}
 .board{display:inline-grid;grid-template-columns:repeat(5,2.6rem);gap:3px;margin:.6rem 0}
 .board span{height:2.6rem;display:grid;place-items:center;background:var(--panel);font-weight:700;border-radius:2px}
-.board .q{background:var(--gold);color:#18181f}
-.board .m{background:#5b2c2c}
+.board .q{background:var(--gold);color:var(--on-gold)}
+.board .m{background:var(--mine)}
 .board .x{opacity:.7}
 .tools{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0}
 .items{width:100%}
 .items td:nth-child(2){font-weight:600;width:12rem}
 .items td:nth-child(3),.items td:nth-child(6){color:var(--muted);white-space:nowrap}
 .items td:nth-child(7){min-width:18rem}
-/* Rarity colours from the game (its epic is #be45a7, lightened here to stay readable) */
-.r1{color:#bbf1a0}.r2{color:#66a8b0}.r3{color:#d062bb}.r4{color:#ffb900}
+/* Rarity colours from the game (its epic is #be45a7, lightened here to stay readable), darkened for light mode */
+.r1{color:light-dark(#3a751b,#bbf1a0)}.r2{color:light-dark(#2a6d76,#66a8b0)}.r3{color:light-dark(#a5338d,#d062bb)}.r4{color:light-dark(#8f5f00,#ffb900)}
 main:has(#items.on){max-width:80rem}
 .items .ic{width:calc(32px + .7rem);padding-right:.7rem}
-.ic img{display:block;max-width:none;margin:-.2rem 0;object-fit:contain;image-rendering:pixelated}
+/* The icons are drawn for a dark background, and many are plain white, so they keep a dark tile in light mode */
+.ic img{display:block;max-width:none;margin:-.2rem 0;object-fit:contain;image-rendering:pixelated;background:var(--tile);box-shadow:0 0 0 3px var(--tile);border-radius:.1rem}
 .ic .big{image-rendering:auto}
 .items .sec th{color:var(--text);font-size:1.2rem;padding-top:1.8rem}
 .items .get{display:block;color:var(--muted);font-size:.92rem;margin-top:.15rem}
